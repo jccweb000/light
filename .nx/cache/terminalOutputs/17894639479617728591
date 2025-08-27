@@ -1,0 +1,1506 @@
+> pnpm --filter @light/platform-docs run dev
+
+
+> @light/platform-docs@0.0.1 dev /Users/jichangchun/code/personal/light/apps/docs
+> docusaurus start --port 3001
+
+[36m[1m[INFO][22m[39m Starting the development server...
+[32m[1m[SUCCESS][22m[39m Docusaurus website is running at: [36m[4mhttp://localhost:3001/light-platform/[24m[39m
+
+[32m●[39m [32mClient[39m [32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m setup (3%)  
+ [90mwatch run[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (10%) [90m0/3 entries 1/3 dependencies 0/0[39m
+[90m modules 0 active[39m 
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (10%) [90m0/3 entries 13/15 dependencies 0[39m
+[90m/13 modules 5 active[39m 
+ [90m../../node_modules/.pnpm/webpack@5.101.3/node_modules/webpack/hot/log.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (10%) [90m0/3 entries 27/32 dependencies 5[39m
+[90m/19 modules 10 active[39m 
+ [90m...2_webpack@5.101.3/node_modules/webpack-dev-server/client/clients/WebSocketClie[39m
+[90mnt.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (10%) [90m0/3 entries 28/42 dependencies 6[39m
+[90m/20 modules 14 active[39m 
+ [90m...15.2_webpack@5.101.3/node_modules/webpack-dev-server/client/modules/logger/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (10%) [90m0/3 entries 36/61 dependencies 1[39m
+[90m7/25 modules 8 active[39m 
+ [90m...eact@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/client/docusaur[39m
+[90mus.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (10%) [90m0/3 entries 46/89 dependencies 1[39m
+[90m9/32 modules 13 active[39m 
+ [90m...2_typescript@5.9.2/node_modules/@docusaurus/core/lib/client/SiteMetadataDefaul[39m
+[90mts.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (10%) [90m0/3 entries 63/104 dependencies [39m
+[90m19/41 modules 19 active[39m 
+ [90m...../node_modules/.pnpm/react-dom@17.0.2_react@17.0.2/node_modules/react-dom/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (28%) [90m1/3 entries 86/122 dependencies [39m
+[90m23/50 modules 23 active[39m 
+ [90mbabel-loader [34m›[39m[90m src/theme/Root.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (28%) [90m1/3 entries 114/144 dependencies[39m
+[90m 28/64 modules 30 active[39m 
+ [90m...5.9.2/node_modules/@docusaurus/core/lib/client/BaseUrlIssueBanner/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 118/147 dependencies[39m
+[90m 36/66 modules 28 active[39m 
+ [90m...m/react-dom@17.0.2_react@17.0.2/node_modules/react-dom/cjs/react-dom.developme[39m
+[90mnt.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 119/171 dependencies[39m
+[90m 38/67 modules 29 active[39m 
+ [90m...script@5.9.2/node_modules/@docusaurus/core/lib/client/theme-fallback/Error/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 135/176 dependencies[39m
+[90m 38/73 modules 32 active[39m 
+ [90mbabel-loader [34m›[39m[90m src/components/ComponentProvider/index.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 154/205 dependencies[39m
+[90m 38/81 modules 39 active[39m 
+ [90m...ules/.pnpm/@babel+runtime@7.28.3/node_modules/@babel/runtime/helpers/esm/exten[39m
+[90mds.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 162/206 dependencies[39m
+[90m 39/86 modules 44 active[39m 
+ [90m...ode_modules/.pnpm/react-fast-compare@3.2.2/node_modules/react-fast-compare/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 177/228 dependencies[39m
+[90m 45/90 modules 44 active[39m 
+ [90m../../node_modules/.pnpm/history@4.10.1/node_modules/history/esm/history.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 196/289 dependencies[39m
+[90m 48/101 modules 52 active[39m 
+ [90m...odules/.pnpm/infima@0.2.0-alpha.42/node_modules/infima/dist/css/default/defaul[39m
+[90mt.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 222/313 dependencies[39m
+[90m 50/114 modules 51 active[39m 
+ [90mbabel-loader [34m›[39m[90m .docusaurus/registry.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 312/404 dependencies[39m
+[90m 61/173 modules 54 active[39m 
+ [90m...ct@17.0.2_typescript@5.9.2/node_modules/@docusaurus/theme-classic/lib/nprogres[39m
+[90ms.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 324/412 dependencies[39m
+[90m 66/176 modules 61 active[39m 
+ [90m...escript@5.9.2/node_modules/@docusaurus/theme-common/lib/contexts/announcementB[39m
+[90mar.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 364/459 dependencies[39m
+[90m 69/184 modules 63 active[39m 
+ [90m...2/node_modules/@docusaurus/theme-common/lib/contexts/navbarSecondaryMenu/displ[39m
+[90may.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 433/518 dependencies[39m
+[90m 76/195 modules 76 active[39m 
+ [90m...typescript@5.9.2/node_modules/@docusaurus/theme-common/lib/hooks/useTOCHighlig[39m
+[90mht.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%)  
+ [90m...typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/markdown/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 588/648 dependencies[39m
+[90m 122/227 modules 97 active[39m 
+ [90m...2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/client/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 597/651 dependencies[39m
+[90m 122/232 modules 106 active[39m 
+ [90mcss-loader [34m›[39m[90m postcss-loader [34m›[39m[90m src/pages/index.module.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 800/915 dependencies[39m
+[90m 128/267 modules 100 active[39m 
+ [90mcss-loader [34m›[39m[90m postcss-loader [34m›[39m[90m src/pages/index.module.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 822/915 dependencies[39m
+[90m 128/267 modules 101 active[39m 
+ [90m...script@5.9.2/node_modules/@docusaurus/theme-common/lib/hooks/useMutationObserv[39m
+[90mer.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 839/921 dependencies[39m
+[90m 129/267 modules 111 active[39m 
+ [90m...ersonal/light/node_modules/.pnpm/stylis@4.2.0/node_modules/stylis/src/Serializ[39m
+[90mer.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 877/951 dependencies[39m
+[90m 148/267 modules 112 active[39m 
+ [90m...pescript@5.9.2/node_modules/@docusaurus/plugin-debug/lib/theme/DebugLayout/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 976/1042 dependencie[39m
+[90ms 176/276 modules 92 active[39m 
+ [90mraw-loader [34m›[39m[90m docs/best-practices/independent-app/code/index.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1017/1063 dependenci[39m
+[90mes 185/288 modules 103 active[39m 
+ [90m....0.2_typescript@5.9.2/node_modules/@docusaurus/theme-classic/lib/theme/SearchB[39m
+[90mar.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1044/1110 dependenci[39m
+[90mes 186/305 modules 116 active[39m 
+ [90m...cript@5.9.2/node_modules/@docusaurus/theme-classic/lib/theme/Navbar/Search/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1062/1141 dependenci[39m
+[90mes 187/312 modules 118 active[39m 
+ [90m.../../node_modules/.pnpm/prismjs@1.30.0/node_modules/prismjs/components|sync|/^.[39m
+[90m\/()$[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1125/1204 dependenci[39m
+[90mes 188/333 modules 131 active[39m 
+ [90m....2/node_modules/@docusaurus/theme-classic/lib/theme/Navbar/Layout/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1176/1221 dependenci[39m
+[90mes 195/338 modules 140 active[39m 
+ [90m...ct@17.0.2/node_modules/@emotion/styled/base/dist/emotion-styled-base.browser.e[39m
+[90msm.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1182/1242 dependenci[39m
+[90mes 200/340 modules 139 active[39m 
+ [90m...act@17.0.85_react-dom@17.0.2_react@17.0.2/node_modules/react-json-view/dist/ma[39m
+[90min.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1203/1251 dependenci[39m
+[90mes 202/348 modules 141 active[39m 
+ [90m...pt@5.9.2/node_modules/@docusaurus/theme-classic/lib/theme/TabItem/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1203/1252 dependenci[39m
+[90mes 202/348 modules 143 active[39m 
+ [90mstatic/img/undraw_docusaurus_mountain.svg[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1216/1278 dependenci[39m
+[90mes 203/355 modules 149 active[39m 
+ [90m...cript@5.9.2/node_modules/@docusaurus/theme-classic/lib/theme/Tabs/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1220/1289 dependenci[39m
+[90mes 203/358 modules 153 active[39m 
+ [90m....9.2/node_modules/@docusaurus/theme-classic/lib/theme/ThemedImage/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1234/1304 dependenci[39m
+[90mes 203/360 modules 154 active[39m 
+ [90m...babel-loader [34m›[39m[90m docs/best-practices/independent-app/code/setting-modal.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1242/1315 dependenci[39m
+[90mes 206/362 modules 153 active[39m 
+ [90m...aurus/theme-classic/lib/theme/DocPage/Layout/Sidebar/ExpandButton/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1278/1339 dependenci[39m
+[90mes 211/370 modules 157 active[39m 
+ [90m...e_modules/@docusaurus/theme-classic/lib/theme/DocPage/Layout/Main/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1288/1344 dependenci[39m
+[90mes 213/374 modules 158 active[39m 
+ [90m.../node_modules/@docusaurus/theme-classic/lib/theme/ColorModeToggle/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1314/1365 dependenci[39m
+[90mes 216/382 modules 164 active[39m 
+ [90m...pt@5.9.2/node_modules/@docusaurus/theme-classic/lib/theme/Heading/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1334/1386 dependenci[39m
+[90mes 220/390 modules 167 active[39m 
+ [90m...9.2/node_modules/@docusaurus/theme-classic/lib/theme/NavbarItem/SearchNavbarIt[39m
+[90mem.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1362/1435 dependenci[39m
+[90mes 225/397 modules 165 active[39m 
+ [90m...2/node_modules/@docusaurus/theme-classic/lib/theme/NavbarItem/DropdownNavbarIt[39m
+[90mem.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1435/1488 dependenci[39m
+[90mes 230/413 modules 177 active[39m 
+ [90m...ght/node_modules/.pnpm/markdown-it@14.1.0/node_modules/markdown-it/lib/rendere[39m
+[90mr.mjs[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 1514/1565 dependenci[39m
+[90mes 235/462 modules 189 active[39m 
+ [90m...ode_modules/@docusaurus/theme-classic/lib/theme/Icon/ExternalLink/styles.modul[39m
+[90me.css[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 2078/2451 dependenci[39m
+[90mes 250/1000 modules 197 active[39m 
+ [90m...@5.9.2/node_modules/@docusaurus/theme-classic/lib/theme/NavbarItem/NavbarNavLi[39m
+[90mnk.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 2398/2460 dependenci[39m
+[90mes 261/1299 modules 186 active[39m 
+ [90m...typescript@5.9.2/node_modules/@docusaurus/theme-classic/lib/theme/TOCItems/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 2478/2507 dependenci[39m
+[90mes 279/1348 modules 214 active[39m 
+ [90m...om@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/AccountBookFill[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 2586/2650 dependenci[39m
+[90mes 291/1362 modules 229 active[39m 
+ [90m...om@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/ApartmentOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 2722/2781 dependenci[39m
+[90mes 297/1382 modules 261 active[39m 
+ [90m...dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/BarChartOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 2869/2900 dependenci[39m
+[90mes 303/1435 modules 309 active[39m 
+ [90m...dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/CalendarOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 2984/3034 dependenci[39m
+[90mes 303/1451 modules 318 active[39m 
+ [90m...react-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/CarTwoTo[39m
+[90mne.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 3174/3222 dependenci[39m
+[90mes 304/1502 modules 374 active[39m 
+ [90m...@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/ColumnWidthOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 3332/3366 dependenci[39m
+[90mes 304/1552 modules 420 active[39m 
+ [90m...-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/DesktopOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 3492/3532 dependenci[39m
+[90mes 306/1587 modules 450 active[39m 
+ [90m...dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/DownloadOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 3691/3732 dependenci[39m
+[90mes 306/1636 modules 504 active[39m 
+ [90m...-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/FileExcelFill[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 3894/3932 dependenci[39m
+[90mes 306/1689 modules 554 active[39m 
+ [90m...act-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/FolderFill[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 4087/4124 dependenci[39m
+[90mes 306/1738 modules 603 active[39m 
+ [90m...ct-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/GroupOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 4258/4301 dependenci[39m
+[90mes 307/1776 modules 642 active[39m 
+ [90m...om@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/InstagramOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 4454/4493 dependenci[39m
+[90mes 307/1828 modules 692 active[39m 
+ [90m...m@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/MediumCircleFill[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 4664/4705 dependenci[39m
+[90mes 307/1879 modules 743 active[39m 
+ [90m...-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/PayCircleFill[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 4832/4871 dependenci[39m
+[90mes 309/1922 modules 782 active[39m 
+ [90m...ct-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/ProfileFill[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 5063/5107 dependenci[39m
+[90mes 309/1976 modules 834 active[39m 
+ [90m...act-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/RiseOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 5244/5290 dependenci[39m
+[90mes 309/2021 modules 884 active[39m 
+ [90m...eact-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/SkinTwoTo[39m
+[90mne.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 5407/5450 dependenci[39m
+[90mes 312/2062 modules 922 active[39m 
+ [90m...dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/SwapLeftOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 5652/5698 dependenci[39m
+[90mes 312/2121 modules 976 active[39m 
+ [90m...t-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/UpCircleFill[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 5861/5906 dependenci[39m
+[90mes 325/2174 modules 1023 active[39m 
+ [90m...ct-dom@17.0.2_react@17.0.2/node_modules/@ant-design/icons/es/icons/ZhihuOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 5966/6013 dependenci[39m
+[90mes 341/2208 modules 1054 active[39m 
+ [90m...ign+icons-svg@4.4.2/node_modules/@ant-design/icons-svg/es/asn/AlipaySquareFill[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6015/6029 dependenci[39m
+[90mes 388/2244 modules 1087 active[39m 
+ [90m...-design+icons-svg@4.4.2/node_modules/@ant-design/icons-svg/es/asn/BoxPlotTwoTo[39m
+[90mne.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6032/6048 dependenci[39m
+[90mes 514/2252 modules 1077 active[39m 
+ [90m...ign+icons-svg@4.4.2/node_modules/@ant-design/icons-svg/es/asn/CreditCardOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6082/6083 dependenci[39m
+[90mes 708/2274 modules 1087 active[39m 
+ [90m...t-design+icons-svg@4.4.2/node_modules/@ant-design/icons-svg/es/asn/GroupOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6093/6093 dependenci[39m
+[90mes 1013/2276 modules 1082 active[39m 
+ [90m...-design+icons-svg@4.4.2/node_modules/@ant-design/icons-svg/es/asn/SlidersTwoTo[39m
+[90mne.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6103/6103 dependenci[39m
+[90mes 1129/2278 modules 1060 active[39m 
+ [90m...ant-design+icons-svg@4.4.2/node_modules/@ant-design/icons-svg/es/asn/UsbOutlin[39m
+[90med.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6112/6113 dependenci[39m
+[90mes 1287/2279 modules 992 active[39m 
+ [90m...escript@5.9.2/node_modules/@docusaurus/theme-common/lib/components/Details/ind[39m
+[90mex.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6140/6148 dependenci[39m
+[90mes 1306/2280 modules 974 active[39m 
+ [90m...2/node_modules/@docusaurus/theme-classic/lib/theme/Heading/styles.module.css|0[39m
+[90m|||}}[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6173/6173 dependenci[39m
+[90mes 1324/2294 modules 970 active[39m 
+ [90m...pm/@ant-design+fast-color@2.0.6/node_modules/@ant-design/fast-color/es/FastCol[39m
+[90mor.js[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6214/6214 dependenci[39m
+[90mes 2207/2302 modules 95 active[39m 
+ [90m...5.9.2/node_modules/@docusaurus/theme-classic/lib/theme/Tag/styles.module.css|0[39m
+[90m|||}}[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6269/6269 dependenci[39m
+[90mes 2275/2313 modules 38 active[39m 
+ [90m...de_modules/@docusaurus/theme-common/lib/components/Details/styles.module.css|0[39m
+[90m|||}}[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 6289/6289 dependenci[39m
+[90mes 2297/2317 modules 20 active[39m 
+ [90m...es/@docusaurus/theme-classic/lib/theme/DocSidebarItem/Link/styles.module.css|0[39m
+[90m|||}}[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m sealing (70%)  
+ [90mfinish module graph[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m sealing (75%) [90mchunk optimization[39m 
+ [90mRemoveEmptyChunksPlugin[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m sealing (88%)  
+ [90mruntime requirements[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m sealing (92%)  
+ [90masset processing[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m✖ Client[39m
+[90m  Compiled with some errors in 9.31s[39m
+
+
+
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/AddKui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/Settings' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/files' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/files.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/overflow' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/overflow.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/placeholder' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/placeholder.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/with-sender' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/demo/with-sender.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@ui-components/components/attachments/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/attachments'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/avatar-and-placement' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/avatar-and-placement.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/header-and-footer' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/header-and-footer.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/loading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/loading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/typing' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/typing.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/markdown' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/markdown.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/variant' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/variant.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/shape' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/shape.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/list' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/list.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/bubble-custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/bubble-custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/list-custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/list-custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/demo/use' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/demo/use.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/demo/change-theme' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/demo/change-theme.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/controlled-mode' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/controlled-mode.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/group' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/group.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/group-sort' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/group-sort.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/infinite-load' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/infinite-load.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/with-menu' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/with-menu.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/nested' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/nested.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/nested-grouping' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/nested-grouping.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/disabled' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/disabled.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-vertical' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-vertical.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-wrap' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-wrap.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-wrap-fixed' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-wrap-fixed.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/nest' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/nest.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/submitType' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/submitType.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech-custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech-custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/actions' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/actions.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header-fixed' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header-fixed.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/footer' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/footer.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/send-style' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/send-style.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/paste-image' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/paste-image.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/focus' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/focus.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/embedded-mode' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/embedded-mode.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/think' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/think.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/block' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/block.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/trigger' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/trigger.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/size' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/size.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/status' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/status.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/collapsible' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/collapsible.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/customization' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/customization.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/nested' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/nested.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/preset' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/preset.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream-cancel' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream-cancel.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/suggestions' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/suggestions.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/custom-content' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/custom-content.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/custom-transformer' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/custom-transformer.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/default-protocol' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/default-protocol.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/custom-protocol' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/custom-protocol.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/model' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/model.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components-root/CHANGELOG.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/intro'
+[1mclient[39m[22m (webpack 5.101.3) compiled with [1m[31m188 errors[39m[22m
+
+[32m●[39m [32mClient[39m [37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (14%) [90m2/3 entries 189/280 dependencies[39m
+[90m 200/59 modules 0 active[39m 
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (63%) [90m3/3 entries 351/351 dependencies[39m
+[90m 2258/120 modules 0 active[39m 
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m sealing (75%) [90mchunk optimization[39m 
+ [90mRemoveEmptyChunksPlugin[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m✖ Client[39m
+[90m  Compiled with some errors in 1.15s[39m
+
+
+
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/AddKui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/Settings' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/avatar-and-placement' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/avatar-and-placement.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/header-and-footer' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/header-and-footer.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/loading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/loading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/typing' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/typing.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/markdown' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/markdown.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/variant' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/variant.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/shape' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/shape.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/list' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/list.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/bubble-custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/bubble-custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/list-custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/demo/list-custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@ui-components/components/bubble/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/bubble'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/demo/use' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/demo/use.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/demo/change-theme' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/demo/change-theme.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@ui-components/components/config-provider/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/config-provider'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/controlled-mode' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/controlled-mode.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/group' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/group.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/group-sort' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/group-sort.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/infinite-load' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/infinite-load.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/with-menu' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/with-menu.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/nested' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/nested.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/nested-grouping' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/demo/nested-grouping.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/conversations/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/conversations'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/disabled' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/disabled.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-vertical' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-vertical.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-wrap' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-wrap.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-wrap-fixed' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/flex-wrap-fixed.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/nest' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/demo/nest.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@ui-components/components/prompts/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/prompts'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/submitType' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/submitType.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech-custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech-custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/actions' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/actions.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header-fixed' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header-fixed.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/footer' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/footer.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/send-style' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/send-style.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/paste-image' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/paste-image.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/focus' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/focus.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/embedded-mode' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/embedded-mode.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/think' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/think.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/block' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/block.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/trigger' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/trigger.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/size' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/size.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/status' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/status.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/collapsible' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/collapsible.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/customization' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/customization.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/nested' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/nested.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/preset' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/preset.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream-cancel' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream-cancel.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/suggestions' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/suggestions.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/custom-content' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/custom-content.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/custom-transformer' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/custom-transformer.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/default-protocol' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/default-protocol.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/custom-protocol' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/custom-protocol.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/model' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/model.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components-root/CHANGELOG.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/intro'
+[1mclient[39m[22m (webpack 5.101.3) compiled with [1m[31m178 errors[39m[22m
+
+[32m●[39m [32mClient[39m [37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (49%) [90m2/3 entries 251/259 dependencies[39m
+[90m 300/91 modules 0 active[39m 
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (65%) [90m3/3 entries 285/285 dependencies[39m
+[90m 2254/116 modules 0 active[39m 
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m sealing (82%)  
+ [90mchunk reviving[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m✖ Client[39m
+[90m  Compiled with some errors in 760.66ms[39m
+
+
+
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/AddKui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/Settings' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/submitType' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/submitType.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech-custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/speech-custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/actions' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/actions.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header-fixed' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/header-fixed.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/footer' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/footer.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/send-style' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/send-style.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/paste-image' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/paste-image.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/focus' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/focus.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/embedded-mode' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@ui-components/components/sender/demo/embedded-mode.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/sender'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/think' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/demo/think.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@ui-components/components/steps/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/steps'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/block' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/block.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/trigger' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/demo/trigger.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@ui-components/components/suggestion/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/suggestion'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/size' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/size.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/status' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/status.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/collapsible' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/collapsible.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/customization' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/customization.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/nested' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/demo/nested.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@ui-components/components/thought-chain/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/thought-chain'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/preset' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/preset.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/custom' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/demo/custom.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-agent/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-agent'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream-cancel' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/stream-cancel.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/suggestions' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/demo/suggestions.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@ui-components/components/use-x-chat/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/use-x-chat'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/custom-content' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/demo/custom-content.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@ui-components/components/welcome/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/welcome'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/custom-transformer' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/demo/custom-transformer.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@ui-components/components/x-request/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-request'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/default-protocol' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/default-protocol.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/custom-protocol' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/custom-protocol.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/model' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/demo/model.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components/components/x-stream/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/x-stream'
+Module not found: Error: Can't resolve '@ui-components-root/CHANGELOG.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/intro'
+[1mclient[39m[22m (webpack 5.101.3) compiled with [1m[31m124 errors[39m[22m
+[31m[1m[ERROR][22m Loading of version failed for version [34m[1mcurrent[22m[39m[31m[39m
+[31m[1m[ERROR][22m Error: Invalid sidebar file at "sidebars.js".[39m
+[31mThese sidebar document ids do not exist:[39m
+[31m- components/attachments/index[39m
+[31m- components/bubble/index[39m
+[31m- components/config-provider/index[39m
+[31m- components/conversations/index[39m
+[31m- components/prompts/index[39m
+[31m- components/sender/index[39m
+[31m- components/steps/index[39m
+[31m- components/suggestion/index[39m
+[31m- components/thought-chain/index[39m
+[31m- components/use-x-agent/index[39m
+[31m- components/use-x-chat/index[39m
+[31m- components/welcome/index[39m
+[31m- components/x-request/index[39m
+[31m- components/x-stream/index[39m
+[31m[39m
+[31mAvailable document ids are:[39m
+[31m- best-practices/independent-app/index[39m
+[31m- components/loading/index[39m
+[31m- guides/contributing[39m
+[31m- guides/dangerously-api-key[39m
+[31m- intro/changelog[39m
+[31m- intro/getting-started[39m
+[31m- intro/installation[39m
+[31m    at Object.checkSidebarsDocIds (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/sidebars/utils.js:181:19)[39m
+[31m    at addDocNavigation (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/docs.js:207:19)[39m
+[31m    at doLoadVersion (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:106:55)[39m
+[31m    at async loadVersion (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:113:28)[39m
+[31m    at async Promise.all (index 0)[39m
+[31m    at async Object.loadContent (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:121:33)[39m
+[31m    at async /Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/plugins/index.js:35:25[39m
+[31m    at async Promise.all (index 0)[39m
+[31m    at async loadPlugins (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/plugins/index.js:34:27)[39m
+[31m    at async load (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/index.js:76:58)[39m
+
+[32m●[39m [32mClient[39m [37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 123/161 dependencies[39m
+[90m 423/97 modules 1 active[39m 
+ [90mraw-loader [34m›[39m[90m docs/best-practices/independent-app/code/index.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 186/186 dependencies[39m
+[90m 500/110 modules 1 active[39m 
+ [90mbabel-loader [34m›[39m[90m docs/best-practices/independent-app/code/index.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m sealing (73%)  
+ [90mafter chunk graph[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m✖ Client[39m
+[90m  Compiled with some errors in 779.05ms[39m
+
+
+
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/AddKui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/Settings' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components-root/CHANGELOG.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/intro'
+[1mclient[39m[22m (webpack 5.101.3) compiled with [1m[31m49 errors[39m[22m
+
+[32m●[39m [32mClient[39m [37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 100/115 dependencies[39m
+[90m 197/48 modules 1 active[39m 
+ [90mraw-loader [34m›[39m[90m docs/best-practices/independent-app/code/index.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (59%) [90m2/3 entries 169/169 dependencies[39m
+[90m 396/102 modules 0 active[39m 
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m✖ Client[39m
+[90m  Compiled with some errors in 365.68ms[39m
+
+
+
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/AddKui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components-root/CHANGELOG.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/intro'
+[1mclient[39m[22m (webpack 5.101.3) compiled with [1m[31m41 errors[39m[22m
+
+[32m●[39m [32mClient[39m [37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (46%) [90m2/3 entries 101/117 dependencies[39m
+[90m 197/49 modules 1 active[39m 
+ [90mraw-loader [34m›[39m[90m docs/best-practices/independent-app/code/context.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (57%) [90m2/3 entries 150/151 dependencies[39m
+[90m 306/84 modules 1 active[39m 
+ [90mbabel-loader [34m›[39m[90m docs/best-practices/independent-app/code/context.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m emitting (98%)  
+ [90mafter emit[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m✖ Client[39m
+[90m  Compiled with some errors in 413.42ms[39m
+
+
+
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@kui/base' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun-ep-team/icons/react/AddKui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@shuyun/ai-ui' in '/Users/jichangchun/code/personal/light/apps/docs/docs/best-practices/independent-app/code'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components-root/CHANGELOG.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/intro'
+[1mclient[39m[22m (webpack 5.101.3) compiled with [1m[31m41 errors[39m[22m
+
+[32m●[39m [32mClient[39m [37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (50%) [90m2/3 entries 125/163 dependencies[39m
+[90m 427/99 modules 1 active[39m 
+ [90mraw-loader [34m›[39m[90m docs/best-practices/independent-app/code/menu.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (64%) [90m3/3 entries 170/170 dependencies[39m
+[90m 465/106 modules 0 active[39m 
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m✖ Client[39m
+[90m  Compiled with some errors in 461.86ms[39m
+
+
+
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components-root/CHANGELOG.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/intro'
+[1mclient[39m[22m (webpack 5.101.3) compiled with [1m[31m38 errors[39m[22m
+
+[32m●[39m [32mClient[39m [37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (51%) [90m2/3 entries 127/165 dependencies[39m
+[90m 431/101 modules 1 active[39m 
+ [90mraw-loader [34m›[39m[90m docs/best-practices/independent-app/code/chat.tsx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (65%) [90m3/3 entries 167/167 dependencies[39m
+[90m 465/103 modules 0 active[39m 
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m✖ Client[39m
+[90m  Compiled with some errors in 398.31ms[39m
+
+
+
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components-root/CHANGELOG.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/intro'
+[1mclient[39m[22m (webpack 5.101.3) compiled with [1m[31m38 errors[39m[22m
+
+[32m●[39m [32mClient[39m [37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (61%) [90m2/3 entries 157/157 dependencies[39m
+[90m 446/94 modules 1 active[39m 
+ [90m...er [34m›[39m[90m mdx-loader [34m›[39m[90m docs/best-practices/independent-app/index.mdx[39m
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m●[39m [32mClient[39m [32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[32m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m[37m█[39m building (63%) [90m2/3 entries 161/161 dependencies[39m
+[90m 447/97 modules 0 active[39m 
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+[32m✖ Client[39m
+[90m  Compiled with some errors in 613.15ms[39m
+
+
+
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/attachments/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/bubble/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/config-provider/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/conversations/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/prompts/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/sender/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/steps/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/suggestion/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/thought-chain/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-agent/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/use-x-chat/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/welcome/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-request/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@site/docs/components/x-stream/index.mdx' in '/Users/jichangchun/code/personal/light/apps/docs/.docusaurus'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/basic.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/color.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/stopLoading.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/demo/custom-icon.tsx' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components/components/loading/docs/api.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/components/loading'
+Module not found: Error: Can't resolve '@ui-components-root/CHANGELOG.md' in '/Users/jichangchun/code/personal/light/apps/docs/docs/intro'
+[1mclient[39m[22m (webpack 5.101.3) compiled with [1m[31m38 errors[39m[22m
+[31m[1m[ERROR][22m Loading of version failed for version [34m[1mcurrent[22m[39m[31m[39m
+[31m[1m[ERROR][22m Error: Invalid sidebar file at "sidebars.js".[39m
+[31mThese sidebar document ids do not exist:[39m
+[31m- components/attachments/index[39m
+[31m- components/bubble/index[39m
+[31m- components/config-provider/index[39m
+[31m- components/conversations/index[39m
+[31m- components/prompts/index[39m
+[31m- components/sender/index[39m
+[31m- components/steps/index[39m
+[31m- components/suggestion/index[39m
+[31m- components/thought-chain/index[39m
+[31m- components/use-x-agent/index[39m
+[31m- components/use-x-chat/index[39m
+[31m- components/welcome/index[39m
+[31m- components/x-request/index[39m
+[31m- components/x-stream/index[39m
+[31m[39m
+[31mAvailable document ids are:[39m
+[31m- best-practices/independent-app/index[39m
+[31m- components/loading/index[39m
+[31m- guides/contributing[39m
+[31m- guides/dangerously-api-key[39m
+[31m- intro/changelog[39m
+[31m- intro/getting-started[39m
+[31m- intro/installation[39m
+[31m    at Object.checkSidebarsDocIds (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/sidebars/utils.js:181:19)[39m
+[31m    at addDocNavigation (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/docs.js:207:19)[39m
+[31m    at doLoadVersion (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:106:55)[39m
+[31m    at async loadVersion (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:113:28)[39m
+[31m    at async Promise.all (index 0)[39m
+[31m    at async Object.loadContent (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:121:33)[39m
+[31m    at async /Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/plugins/index.js:35:25[39m
+[31m    at async Promise.all (index 0)[39m
+[31m    at async loadPlugins (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/plugins/index.js:34:27)[39m
+[31m    at async load (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/index.js:76:58)[39m

@@ -1,0 +1,9 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#1976D2"/>
+  <rect x="150" y="215" width="200" height="200" rx="20" fill="white" fill-opacity="0.9"/>
+  <path d="M235 265H265C276.046 265 285 273.954 285 285V345C285 356.046 276.046 365 265 365H235C223.954 365 215 356.046 215 345V285C215 273.954 223.954 265 235 265Z" stroke="#1976D2" stroke-width="10"/>
+  <path d="M235 315H265" stroke="#1976D2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M250 300V330" stroke="#1976D2" stroke-width="10" stroke-linecap="round"/>
+  <text x="400" y="340" font-family="Arial, sans-serif" font-size="80" font-weight="bold" fill="white">Shuyun UI Components</text>
+  <text x="400" y="400" font-family="Arial, sans-serif" font-size="32" fill="white">Modern React component library</text>
+</svg> 

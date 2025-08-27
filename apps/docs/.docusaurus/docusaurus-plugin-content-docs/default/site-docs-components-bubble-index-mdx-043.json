@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/bubble/index",
+  "id": "components/bubble/index",
+  "title": "Bubble 对话气泡",
+  "description": "用于聊天的气泡组件。",
+  "source": "@site/docs/components/bubble/index.mdx",
+  "sourceDirName": "components/bubble",
+  "slug": "/components/bubble/",
+  "permalink": "/light-platform/docs/components/bubble/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/bubble/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Bubble 对话气泡"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "Welcome 欢迎组件",
+    "permalink": "/light-platform/docs/components/welcome/"
+  },
+  "next": {
+    "title": "Conversations 管理对话",
+    "permalink": "/light-platform/docs/components/conversations/"
+  }
+}

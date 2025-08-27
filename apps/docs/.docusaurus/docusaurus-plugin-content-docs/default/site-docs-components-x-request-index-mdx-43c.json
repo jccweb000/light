@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/x-request/index",
+  "id": "components/x-request/index",
+  "title": "XRequest 请求",
+  "description": "XRequest 组件用于处理 HTTP 请求，特别是与 AI 服务相关的请求。",
+  "source": "@site/docs/components/x-request/index.mdx",
+  "sourceDirName": "components/x-request",
+  "slug": "/components/x-request/",
+  "permalink": "/light-platform/docs/components/x-request/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/x-request/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 14,
+  "frontMatter": {
+    "sidebar_position": 14,
+    "title": "XRequest 请求"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "useXChat 数据管理",
+    "permalink": "/light-platform/docs/components/use-x-chat/"
+  },
+  "next": {
+    "title": "XStream 流式请求",
+    "permalink": "/light-platform/docs/components/x-stream/"
+  }
+}

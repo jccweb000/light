@@ -1,0 +1,20 @@
+{
+  "unversionedId": "components/loading/index",
+  "id": "components/loading/index",
+  "title": "Loading 加载",
+  "description": "加载状态",
+  "source": "@site/docs/components/loading/index.mdx",
+  "sourceDirName": "components/loading",
+  "slug": "/components/loading/",
+  "permalink": "/light-platform/docs/components/loading/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/loading/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8,
+    "title": "Loading 加载"
+  },
+  "sidebar": "componentsSidebar"
+}

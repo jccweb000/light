@@ -1,0 +1,127 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "tutorialSidebar": [
+      {
+        "type": "category",
+        "label": "介绍",
+        "items": [
+          {
+            "type": "link",
+            "label": "入门指南",
+            "href": "/light-platform/docs/intro/getting-started",
+            "docId": "intro/getting-started"
+          },
+          {
+            "type": "link",
+            "label": "安装",
+            "href": "/light-platform/docs/intro/installation",
+            "docId": "intro/installation"
+          },
+          {
+            "type": "link",
+            "label": "更新日志",
+            "href": "/light-platform/docs/intro/changelog",
+            "docId": "intro/changelog"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "指南",
+        "items": [
+          {
+            "type": "link",
+            "label": "贡献指南",
+            "href": "/light-platform/docs/guides/contributing",
+            "docId": "guides/contributing"
+          },
+          {
+            "type": "link",
+            "label": "dangerouslyApiKey 说明",
+            "href": "/light-platform/docs/guides/dangerously-api-key",
+            "docId": "guides/dangerously-api-key"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ],
+    "componentsSidebar": [
+      {
+        "type": "category",
+        "label": "通用",
+        "items": [
+          {
+            "type": "link",
+            "label": "Loading 加载",
+            "href": "/light-platform/docs/components/loading/",
+            "docId": "components/loading/index"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ],
+    "bestPracticesSidebar": [
+      {
+        "type": "link",
+        "label": "独立应用",
+        "href": "/light-platform/docs/best-practices/independent-app/",
+        "docId": "best-practices/independent-app/index"
+      }
+    ]
+  },
+  "docs": {
+    "best-practices/independent-app/index": {
+      "id": "best-practices/independent-app/index",
+      "title": "独立应用",
+      "description": "如何使用",
+      "sidebar": "bestPracticesSidebar"
+    },
+    "components/loading/index": {
+      "id": "components/loading/index",
+      "title": "Loading 加载",
+      "description": "加载状态",
+      "sidebar": "componentsSidebar"
+    },
+    "guides/contributing": {
+      "id": "guides/contributing",
+      "title": "贡献指南",
+      "description": "本指南解释如何为数云 AI UI 组件库做出贡献。我们欢迎每个人的贡献！无论您是修复错误、添加功能还是改进文档，我们都非常感谢您的帮助。",
+      "sidebar": "tutorialSidebar"
+    },
+    "guides/dangerously-api-key": {
+      "id": "guides/dangerously-api-key",
+      "title": "dangerouslyApiKey 说明",
+      "description": "请认真阅读，这很重要 !!! 我们在 useXAgent 、 XRequest 里提供了 dangerouslyApiKey 这里对其做一个详细的说明。",
+      "sidebar": "tutorialSidebar"
+    },
+    "intro/changelog": {
+      "id": "intro/changelog",
+      "title": "更新日志",
+      "description": "",
+      "sidebar": "tutorialSidebar"
+    },
+    "intro/getting-started": {
+      "id": "intro/getting-started",
+      "title": "入门指南",
+      "description": "欢迎阅读数云 AI UI 组件文档！本指南将帮助您开始使用我们的组件库。",
+      "sidebar": "tutorialSidebar"
+    },
+    "intro/installation": {
+      "id": "intro/installation",
+      "title": "安装",
+      "description": "本指南提供了数云 AI UI 组件库的详细安装说明。",
+      "sidebar": "tutorialSidebar"
+    }
+  }
+}

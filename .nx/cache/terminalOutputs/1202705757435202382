@@ -1,0 +1,26 @@
+> pnpm --filter @light/platform-docs run dev
+
+
+> @light/platform-docs@0.0.1 dev /Users/jichangchun/code/personal/light/apps/docs
+> docusaurus start --port 3001
+
+[33m[39m
+[33m╭──────────────────────────────────────────────────────────────────────────────────╮[39m[33m│[39m                                                                                  [33m│[39m[33m│[39m                          Update available [2m2.0.0[22m → [32m3.8.1[39m                          [33m│[39m[33m│[39m                                                                                  [33m│[39m[33m│[39m    To upgrade Docusaurus packages with the latest version, run the following     [33m│[39m[33m│[39m                                    command:                                      [33m│[39m[33m│[39m        [36m`npm i @docusaurus/core@latest @docusaurus/preset-classic@latest[39m          [33m│[39m[33m│[39m     [36m@docusaurus/theme-classic@latest @docusaurus/module-type-aliases@latest[39m      [33m│[39m[33m│[39m                            [36m@docusaurus/types@latest`[39m                             [33m│[39m[33m│[39m                                                                                  [33m│[39m[33m╰──────────────────────────────────────────────────────────────────────────────────╯[39m
+[33m[39m
+[36m[1m[INFO][22m[39m Starting the development server...
+[31m[1m[ERROR][22m Error: The docs folder does not exist for version "current". A docs folder is expected to be found at docs.[39m
+[31m    at getVersionMetadataPaths (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/versions/files.js:123:15)[39m
+[31m    at async createVersionMetadata (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/versions/index.js:93:68)[39m
+[31m    at async Promise.all (index 0)[39m
+[31m    at async readVersionsMetadata (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/versions/index.js:145:30)[39m
+[31m    at async Object.pluginContentDocs [as plugin] (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:32:30)[39m
+[31m    at async initializePlugin (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/plugins/init.js:83:32)[39m
+[31m    at async Promise.all (index 0)[39m
+[31m    at async initPlugins (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/plugins/init.js:91:21)[39m
+[31m    at async loadPlugins (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/plugins/index.js:26:21)[39m
+[31m    at async load (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/index.js:76:58)[39m
+[36m[1m[INFO][22m[39m Docusaurus version: [33m2.0.0[39m
+Node version: [33mv16.20.2[39m
+/Users/jichangchun/code/personal/light/apps/docs:
+[41m[30m ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL [39m[49m [31m@light/platform-docs@0.0.1 dev: `docusaurus start --port 3001`[39m
+[31mExit status 1[39m

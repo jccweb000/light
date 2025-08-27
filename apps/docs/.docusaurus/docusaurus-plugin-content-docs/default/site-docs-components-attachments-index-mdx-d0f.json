@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/attachments/index",
+  "id": "components/attachments/index",
+  "title": "Attachments 输入附件",
+  "description": "用于展示一组附件信息集合。",
+  "source": "@site/docs/components/attachments/index.mdx",
+  "sourceDirName": "components/attachments",
+  "slug": "/components/attachments/",
+  "permalink": "/light-platform/docs/components/attachments/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/attachments/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Attachments 输入附件"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "Suggestion 快捷指令",
+    "permalink": "/light-platform/docs/components/suggestion/"
+  },
+  "next": {
+    "title": "useXAgent 模型调度",
+    "permalink": "/light-platform/docs/components/use-x-agent/"
+  }
+}

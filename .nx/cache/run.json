@@ -1,0 +1,32 @@
+{
+  "run": {
+    "command": "nx run-many --target=dev --all",
+    "startTime": "2025-08-26T11:20:35.450Z",
+    "endTime": "2025-08-26T11:23:08.811Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "@light/platform-docs:dev",
+      "target": "dev",
+      "projectName": "@light/platform-docs",
+      "hash": "2886291944911343985",
+      "startTime": "2025-08-26T11:20:35.485Z",
+      "endTime": "2025-08-26T11:20:36.964Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
+    },
+    {
+      "taskId": "@light/base:dev",
+      "target": "dev",
+      "projectName": "@light/base",
+      "hash": "5503842835579657664",
+      "startTime": "2025-08-26T11:20:35.485Z",
+      "endTime": "2025-08-26T11:23:08.808Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    }
+  ]
+}

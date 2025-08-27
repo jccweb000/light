@@ -1,0 +1,12 @@
+
+> @light/base@0.0.1 dev /Users/jichangchun/code/personal/light/packages/base
+> rollup -c -w
+
+c[4mrollup v4.10.0[24m
+[36mbundles [1msrc/index.ts[22m → [1mdist/esm[22m...[39m
+[32mcreated [1mdist/esm[22m in [1m736ms[22m[39m
+[36mbundles [1msrc/index.ts[22m → [1mdist/cjs[22m...[39m
+[32mcreated [1mdist/cjs[22m in [1m434ms[22m[39m
+
+[2025-08-26 18:55:21] waiting for changes...
+ii  ^[  

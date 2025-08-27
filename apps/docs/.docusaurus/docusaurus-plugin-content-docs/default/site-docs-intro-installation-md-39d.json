@@ -1,0 +1,27 @@
+{
+  "unversionedId": "intro/installation",
+  "id": "intro/installation",
+  "title": "安装",
+  "description": "本指南提供了数云 AI UI 组件库的详细安装说明。",
+  "source": "@site/docs/intro/installation.md",
+  "sourceDirName": "intro",
+  "slug": "/intro/installation",
+  "permalink": "/light-platform/docs/intro/installation",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/intro/installation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "入门指南",
+    "permalink": "/light-platform/docs/intro/getting-started"
+  },
+  "next": {
+    "title": "更新日志",
+    "permalink": "/light-platform/docs/intro/changelog"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "@light/platform-docs",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "docusaurus start --port 3001",
+    "build": "cross-env NODE_ENV=production docusaurus build",
+    "serve": "docusaurus serve",
+    "clear": "docusaurus clear",
+    "clean": "rimraf .docusaurus node_modules build"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.4.0",
+    "@docusaurus/core": "^2.x",
+    "@docusaurus/preset-classic": "^2.x",
+    "@docusaurus/theme-classic": "^2.x",
+    "@emotion/react": "^11.11.3",
+    "@emotion/styled": "^11.11.0",
+    "@light/base": "workspace:*",
+    "@mdx-js/react": "^1.x",
+    "clsx": "^2.0.0",
+    "markdown-it": "^14.1.0",
+    "prism-react-renderer": "^1.2.1",
+    "raw-loader": "^4.0.2",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-infinite-scroll-component": "^6.1.0"
+  },
+  "devDependencies": {
+    "@docusaurus/module-type-aliases": "^2.x",
+    "@docusaurus/types": "^2.x",
+    "@emotion/babel-preset-css-prop": "^11.12.0",
+    "@tsconfig/docusaurus": "^2.x",
+    "@types/node": "^22.14.0",
+    "@types/react": "^17.0.85",
+    "@types/react-dom": "^17.0.26",
+    "antd-style": "^3.7.1",
+    "cross-env": "^10.0.0",
+    "express-http-proxy": "^1.6.3",
+    "rehype-katex": "^7.0.1",
+    "rehype-raw": "^7.0.0",
+    "remark-gfm": "^4.0.1",
+    "rimraf": "^5.0.5",
+    "tsx": "^4.19.4",
+    "typescript": "^5.3.3",
+    "unist-util-visit": "^5.0.0",
+    "wait-file": "^1.0.5"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

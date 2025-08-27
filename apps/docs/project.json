@@ -1,0 +1,52 @@
+{
+  "name": "@light/platform-docs",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/docs",
+  "projectType": "application",
+  "targets": {
+    "dev": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @light/platform-docs run dev"
+      },
+      "dependsOn": [
+        {
+          "projects": ["@light/base"],
+          "target": "build"
+        }
+      ]
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @light/platform-docs run build"
+      },
+      "dependsOn": [
+        {
+          "projects": ["@light/base"],
+          "target": "build"
+        }
+      ]
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @light/platform-docs run serve"
+      },
+      "dependsOn": [
+        {
+          "projects": ["@light/base"],
+          "target": "build"
+        }
+      ]
+    },
+    "clean": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @light/platform-docs run clean"
+      }
+    }
+  },
+  "tags": [],
+  "implicitDependencies": ["@light/base"]
+}

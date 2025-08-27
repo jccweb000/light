@@ -1,0 +1,23 @@
+{
+  "unversionedId": "intro/getting-started",
+  "id": "intro/getting-started",
+  "title": "入门指南",
+  "description": "欢迎阅读数云 AI UI 组件文档！本指南将帮助您开始使用我们的组件库。",
+  "source": "@site/docs/intro/getting-started.md",
+  "sourceDirName": "intro",
+  "slug": "/intro/getting-started",
+  "permalink": "/light-platform/docs/intro/getting-started",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/intro/getting-started.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "安装",
+    "permalink": "/light-platform/docs/intro/installation"
+  }
+}

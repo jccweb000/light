@@ -1,0 +1,528 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.4.1",
+  "pathMappings": {
+    "@light/base": [
+      "packages/base/src/*"
+    ],
+    "@light/utils": [
+      "packages/utils/src/*"
+    ]
+  },
+  "nxJsonPlugins": [],
+  "pluginsConfig": {
+    "@nx/js": {
+      "analyzeSourceFiles": false
+    }
+  },
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": "tsconfig.base.json",
+        "hash": "7981459118231541088"
+      },
+      {
+        "file": "package.json",
+        "hash": "17748001971808948954"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "7563390484625587671"
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "hash": "11805071067713496448"
+      },
+      {
+        "file": "lerna.json",
+        "hash": "4947086247578741894"
+      },
+      {
+        "file": "nx.json",
+        "hash": "14517544675230001010"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "7663861978715868291"
+      },
+      {
+        "file": ".eslintrc.json",
+        "hash": "10209054801895441248"
+      },
+      {
+        "file": ".prettierrc.js",
+        "hash": "12037050995371512417"
+      }
+    ],
+    "projectFileMap": {
+      "@light/base": [
+        {
+          "file": "packages/base/CHANGELOG.md",
+          "hash": "6994371165068813520"
+        },
+        {
+          "file": "packages/base/dist/cjs/components/loading/index.d.ts",
+          "hash": "10022029838646757495"
+        },
+        {
+          "file": "packages/base/dist/cjs/components/loading/index.js",
+          "hash": "9286481508454241844"
+        },
+        {
+          "file": "packages/base/dist/cjs/components/loading/index.js.map",
+          "hash": "8791984407839195649"
+        },
+        {
+          "file": "packages/base/dist/cjs/index.d.ts",
+          "hash": "8433327339739428545"
+        },
+        {
+          "file": "packages/base/dist/cjs/index.js",
+          "hash": "2825972019033480198"
+        },
+        {
+          "file": "packages/base/dist/cjs/index.js.map",
+          "hash": "10620649220154928417"
+        },
+        {
+          "file": "packages/base/dist/esm/components/loading/index.d.ts",
+          "hash": "10022029838646757495"
+        },
+        {
+          "file": "packages/base/dist/esm/components/loading/index.js",
+          "hash": "11386359123326221350"
+        },
+        {
+          "file": "packages/base/dist/esm/components/loading/index.js.map",
+          "hash": "5441169919010960198"
+        },
+        {
+          "file": "packages/base/dist/esm/index.d.ts",
+          "hash": "8433327339739428545"
+        },
+        {
+          "file": "packages/base/dist/esm/index.js",
+          "hash": "645741554788243823"
+        },
+        {
+          "file": "packages/base/dist/esm/index.js.map",
+          "hash": "9690739345896466478"
+        },
+        {
+          "file": "packages/base/package.json",
+          "hash": "15190629680454940598",
+          "deps": [
+            "npm:react",
+            "npm:react-dom",
+            "npm:@rollup/plugin-commonjs",
+            "npm:@rollup/plugin-node-resolve",
+            "npm:@rollup/plugin-typescript",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:antd",
+            "npm:react-docgen",
+            "npm:rollup",
+            "npm:rollup-plugin-dts",
+            "npm:rollup-plugin-peer-deps-external",
+            "npm:ts-node",
+            "npm:typescript",
+            "npm:@emotion/react",
+            "npm:@emotion/styled",
+            "npm:classnames",
+            "npm:nanoid",
+            "npm:rc-motion",
+            "npm:rc-util",
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "packages/base/rollup.config.mjs",
+          "hash": "13136899392417045459"
+        },
+        {
+          "file": "packages/base/scripts/generate-api-docs.mjs",
+          "hash": "16225551315915014369"
+        },
+        {
+          "file": "packages/base/src/components/loading/demo/basic.tsx",
+          "hash": "10456184777674732288"
+        },
+        {
+          "file": "packages/base/src/components/loading/docs/api.md",
+          "hash": "1017302028240382980"
+        },
+        {
+          "file": "packages/base/src/components/loading/index.tsx",
+          "hash": "1583019012226494628"
+        },
+        {
+          "file": "packages/base/src/index.ts",
+          "hash": "9964244162311196366"
+        },
+        {
+          "file": "packages/base/tsconfig.build.json",
+          "hash": "17267466714871672667"
+        },
+        {
+          "file": "packages/base/tsconfig.bundle.json",
+          "hash": "10772918987234548330"
+        },
+        {
+          "file": "packages/base/tsconfig.json",
+          "hash": "4821425143324046494"
+        }
+      ],
+      "@light/platform-docs": [
+        {
+          "file": "apps/docs/.docusaurus/DONT-EDIT-THIS-FOLDER",
+          "hash": "16647386527985194860"
+        },
+        {
+          "file": "apps/docs/.docusaurus/client-modules.js",
+          "hash": "5780837233381724121"
+        },
+        {
+          "file": "apps/docs/.docusaurus/codeTranslations.json",
+          "hash": "1389868326933519382"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/plugin-route-context-module-100.json",
+          "hash": "4166602251132029659"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-best-practices-independent-app-index-mdx-2a8.json",
+          "hash": "4229434214606927080"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-attachments-index-mdx-d0f.json",
+          "hash": "9291495172176938579"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-bubble-index-mdx-043.json",
+          "hash": "4619698355895772893"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-config-provider-index-mdx-4ca.json",
+          "hash": "3967677065647584101"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-conversations-index-mdx-942.json",
+          "hash": "8828880998305878803"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-loading-index-mdx-0a0.json",
+          "hash": "7029082818212631752"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-prompts-index-mdx-1b5.json",
+          "hash": "4746936209404076355"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-sender-index-mdx-aaf.json",
+          "hash": "13215188215201038755"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-steps-index-mdx-b3b.json",
+          "hash": "2207318492063106654"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-suggestion-index-mdx-7e7.json",
+          "hash": "4886165178339690623"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-thought-chain-index-mdx-951.json",
+          "hash": "14479914257160497108"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-use-x-agent-index-mdx-8bb.json",
+          "hash": "13559514577414627128"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-use-x-chat-index-mdx-f73.json",
+          "hash": "4200374722025958518"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-welcome-index-mdx-0b0.json",
+          "hash": "7251224898306255756"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-x-request-index-mdx-43c.json",
+          "hash": "13700465709296634054"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-x-stream-index-mdx-9ce.json",
+          "hash": "7784179811586681372"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-guides-contributing-md-d43.json",
+          "hash": "14941977739234515020"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-guides-dangerously-api-key-md-0a7.json",
+          "hash": "11338216538983450909"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-intro-changelog-mdx-fde.json",
+          "hash": "6737390054009598056"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-intro-getting-started-md-791.json",
+          "hash": "11724181961945115617"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-intro-installation-md-39d.json",
+          "hash": "18048391706127287523"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/version-current-metadata-prop-751.json",
+          "hash": "13712004948110721985"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-content-pages/default/plugin-route-context-module-100.json",
+          "hash": "14097637117179326899"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-debug/default/docusaurus-debug-all-content-673.json",
+          "hash": "11557612404202937353"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus-plugin-debug/default/plugin-route-context-module-100.json",
+          "hash": "11292418607556862267"
+        },
+        {
+          "file": "apps/docs/.docusaurus/docusaurus.config.mjs",
+          "hash": "12884195436555951502"
+        },
+        {
+          "file": "apps/docs/.docusaurus/globalData.json",
+          "hash": "8905104989735892905"
+        },
+        {
+          "file": "apps/docs/.docusaurus/i18n.json",
+          "hash": "8465435436360896028"
+        },
+        {
+          "file": "apps/docs/.docusaurus/registry.js",
+          "hash": "18389536646631148227"
+        },
+        {
+          "file": "apps/docs/.docusaurus/routes.js",
+          "hash": "3341790542325033756"
+        },
+        {
+          "file": "apps/docs/.docusaurus/routesChunkNames.json",
+          "hash": "3590059036092542864"
+        },
+        {
+          "file": "apps/docs/.docusaurus/site-metadata.json",
+          "hash": "2860776499740739730"
+        },
+        {
+          "file": "apps/docs/babel.config.js",
+          "hash": "6940493386121009543"
+        },
+        {
+          "file": "apps/docs/docs/best-practices/independent-app/code/context.tsx",
+          "hash": "12233913343838879448"
+        },
+        {
+          "file": "apps/docs/docs/best-practices/independent-app/code/index.tsx",
+          "hash": "17388284084196267681"
+        },
+        {
+          "file": "apps/docs/docs/best-practices/independent-app/code/menu.tsx",
+          "hash": "4865975800385014388"
+        },
+        {
+          "file": "apps/docs/docs/best-practices/independent-app/index.mdx",
+          "hash": "1836149269549498759"
+        },
+        {
+          "file": "apps/docs/docs/components/_theme-provider.mdx",
+          "hash": "10938611192645260165"
+        },
+        {
+          "file": "apps/docs/docs/components/loading/index.mdx",
+          "hash": "899401619385736648"
+        },
+        {
+          "file": "apps/docs/docs/guides/_accessibility.md",
+          "hash": "17412150738103551778"
+        },
+        {
+          "file": "apps/docs/docs/guides/_best-practices.md",
+          "hash": "15782757617142751793"
+        },
+        {
+          "file": "apps/docs/docs/guides/_customization.md",
+          "hash": "4931424190508617084"
+        },
+        {
+          "file": "apps/docs/docs/guides/_theming.md",
+          "hash": "10663033222989310435"
+        },
+        {
+          "file": "apps/docs/docs/guides/contributing.md",
+          "hash": "15717559515005638179"
+        },
+        {
+          "file": "apps/docs/docs/guides/dangerously-api-key.md",
+          "hash": "5608134061640917226"
+        },
+        {
+          "file": "apps/docs/docs/intro/_configuration.md",
+          "hash": "3115170153178248494"
+        },
+        {
+          "file": "apps/docs/docs/intro/changelog.mdx",
+          "hash": "4237957304321163884"
+        },
+        {
+          "file": "apps/docs/docs/intro/getting-started.md",
+          "hash": "7718838754875365723"
+        },
+        {
+          "file": "apps/docs/docs/intro/installation.md",
+          "hash": "4334649325188178340"
+        },
+        {
+          "file": "apps/docs/docusaurus.config.js",
+          "hash": "11351349923169009505"
+        },
+        {
+          "file": "apps/docs/package.json",
+          "hash": "14489054300866868548",
+          "deps": [
+            "npm:@docusaurus/module-type-aliases",
+            "npm:@docusaurus/types",
+            "npm:@emotion/babel-preset-css-prop",
+            "npm:@tsconfig/docusaurus",
+            "npm:@types/node",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:antd-style",
+            "npm:cross-env",
+            "npm:express-http-proxy",
+            "npm:rehype-katex",
+            "npm:rehype-raw",
+            "npm:remark-gfm",
+            "npm:rimraf",
+            "npm:tsx",
+            "npm:typescript",
+            "npm:unist-util-visit",
+            "npm:wait-file",
+            "npm:@ant-design/icons",
+            "npm:@docusaurus/core",
+            "npm:@docusaurus/preset-classic",
+            "npm:@docusaurus/theme-classic",
+            "npm:@emotion/react",
+            "npm:@emotion/styled",
+            "@light/base",
+            "npm:@mdx-js/react",
+            "npm:clsx",
+            "npm:markdown-it",
+            "npm:prism-react-renderer",
+            "npm:raw-loader",
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-infinite-scroll-component"
+          ]
+        },
+        {
+          "file": "apps/docs/plugins/custom-paths-config/index.js",
+          "hash": "12269249083389367091"
+        },
+        {
+          "file": "apps/docs/project.json",
+          "hash": "10044868798132839813"
+        },
+        {
+          "file": "apps/docs/sidebars.js",
+          "hash": "9873545301185179689"
+        },
+        {
+          "file": "apps/docs/src/components/ComponentDemo/index.tsx",
+          "hash": "7120967833986180651"
+        },
+        {
+          "file": "apps/docs/src/components/ComponentDemo/styles.module.css",
+          "hash": "16471055534562678312"
+        },
+        {
+          "file": "apps/docs/src/components/ComponentProvider/index.tsx",
+          "hash": "866512323626774786"
+        },
+        {
+          "file": "apps/docs/src/components/HomepageFeatures/index.tsx",
+          "hash": "1762339763800736183"
+        },
+        {
+          "file": "apps/docs/src/components/HomepageFeatures/styles.module.css",
+          "hash": "11976988424181315400"
+        },
+        {
+          "file": "apps/docs/src/css/custom.css",
+          "hash": "1943325619734426233"
+        },
+        {
+          "file": "apps/docs/src/pages/index.module.css",
+          "hash": "1481578869807155512"
+        },
+        {
+          "file": "apps/docs/src/pages/index.tsx",
+          "hash": "5354397746920166292"
+        },
+        {
+          "file": "apps/docs/src/theme/Root.tsx",
+          "hash": "10550496774533367989"
+        },
+        {
+          "file": "apps/docs/src/types/global.d.ts",
+          "hash": "9317100782551457678"
+        },
+        {
+          "file": "apps/docs/src/types/svg.d.ts",
+          "hash": "11373193730749051482"
+        },
+        {
+          "file": "apps/docs/static/img/favicon.svg",
+          "hash": "17884550036903697706"
+        },
+        {
+          "file": "apps/docs/static/img/logo.svg",
+          "hash": "7363568161622365044"
+        },
+        {
+          "file": "apps/docs/static/img/social-card.svg",
+          "hash": "3465660767962495058"
+        },
+        {
+          "file": "apps/docs/static/img/undraw_docusaurus_mountain.svg",
+          "hash": "9548206866402817726"
+        },
+        {
+          "file": "apps/docs/static/img/undraw_docusaurus_react.svg",
+          "hash": "4381335674098106013"
+        },
+        {
+          "file": "apps/docs/static/img/undraw_docusaurus_tree.svg",
+          "hash": "9773921814304396158"
+        },
+        {
+          "file": "apps/docs/tsconfig.json",
+          "hash": "8757305310011490896"
+        }
+      ],
+      "@light/utils": [
+        {
+          "file": "packages/utils/package.json",
+          "hash": "12788008172154085763"
+        },
+        {
+          "file": "packages/utils/src/object.ts",
+          "hash": "7711969469014966631"
+        }
+      ]
+    }
+  }
+}

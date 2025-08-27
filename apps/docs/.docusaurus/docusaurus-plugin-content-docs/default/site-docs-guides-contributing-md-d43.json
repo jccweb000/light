@@ -1,0 +1,27 @@
+{
+  "unversionedId": "guides/contributing",
+  "id": "guides/contributing",
+  "title": "贡献指南",
+  "description": "本指南解释如何为数云 AI UI 组件库做出贡献。我们欢迎每个人的贡献！无论您是修复错误、添加功能还是改进文档，我们都非常感谢您的帮助。",
+  "source": "@site/docs/guides/contributing.md",
+  "sourceDirName": "guides",
+  "slug": "/guides/contributing",
+  "permalink": "/light-platform/docs/guides/contributing",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/guides/contributing.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "更新日志",
+    "permalink": "/light-platform/docs/intro/changelog"
+  },
+  "next": {
+    "title": "dangerouslyApiKey 说明",
+    "permalink": "/light-platform/docs/guides/dangerously-api-key"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/use-x-chat/index",
+  "id": "components/use-x-chat/index",
+  "title": "useXChat 数据管理",
+  "description": "useXChat 是一个用于处理聊天交互的 React Hook。",
+  "source": "@site/docs/components/use-x-chat/index.mdx",
+  "sourceDirName": "components/use-x-chat",
+  "slug": "/components/use-x-chat/",
+  "permalink": "/light-platform/docs/components/use-x-chat/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/use-x-chat/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 12,
+  "frontMatter": {
+    "sidebar_position": 12,
+    "title": "useXChat 数据管理"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "useXAgent 模型调度",
+    "permalink": "/light-platform/docs/components/use-x-agent/"
+  },
+  "next": {
+    "title": "XRequest 请求",
+    "permalink": "/light-platform/docs/components/x-request/"
+  }
+}

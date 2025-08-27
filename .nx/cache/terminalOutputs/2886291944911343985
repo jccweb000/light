@@ -1,0 +1,48 @@
+> pnpm --filter @light/platform-docs run dev
+
+
+> @light/platform-docs@0.0.1 dev /Users/jichangchun/code/personal/light/apps/docs
+> docusaurus start --port 3001
+
+[36m[1m[INFO][22m[39m Starting the development server...
+[31m[1m[ERROR][22m Loading of version failed for version [34m[1mcurrent[22m[39m[31m[39m
+[31m[1m[ERROR][22m Error: Invalid sidebar file at "sidebars.js".[39m
+[31mThese sidebar document ids do not exist:[39m
+[31m- components/attachments/index[39m
+[31m- components/bubble/index[39m
+[31m- components/config-provider/index[39m
+[31m- components/conversations/index[39m
+[31m- components/prompts/index[39m
+[31m- components/sender/index[39m
+[31m- components/steps/index[39m
+[31m- components/suggestion/index[39m
+[31m- components/thought-chain/index[39m
+[31m- components/use-x-agent/index[39m
+[31m- components/use-x-chat/index[39m
+[31m- components/welcome/index[39m
+[31m- components/x-request/index[39m
+[31m- components/x-stream/index[39m
+[31m[39m
+[31mAvailable document ids are:[39m
+[31m- best-practices/independent-app/index[39m
+[31m- components/loading/index[39m
+[31m- guides/contributing[39m
+[31m- guides/dangerously-api-key[39m
+[31m- intro/changelog[39m
+[31m- intro/getting-started[39m
+[31m- intro/installation[39m
+[31m    at Object.checkSidebarsDocIds (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/sidebars/utils.js:181:19)[39m
+[31m    at addDocNavigation (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/docs.js:207:19)[39m
+[31m    at doLoadVersion (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:106:55)[39m
+[31m    at async loadVersion (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:113:28)[39m
+[31m    at async Promise.all (index 0)[39m
+[31m    at async Object.loadContent (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+plugin-content-docs@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/plugin-content-docs/lib/index.js:121:33)[39m
+[31m    at async /Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/plugins/index.js:35:25[39m
+[31m    at async Promise.all (index 0)[39m
+[31m    at async loadPlugins (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/plugins/index.js:34:27)[39m
+[31m    at async load (/Users/jichangchun/code/personal/light/node_modules/.pnpm/@docusaurus+core@2.0.0_@docusaurus+types@2.0.0_react-dom@17.0.2_react@17.0.2_typescript@5.9.2/node_modules/@docusaurus/core/lib/server/index.js:76:58)[39m
+[36m[1m[INFO][22m[39m Docusaurus version: [33m2.0.0[39m
+Node version: [33mv16.20.2[39m
+/Users/jichangchun/code/personal/light/apps/docs:
+[41m[30m ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL [39m[49m [31m@light/platform-docs@0.0.1 dev: `docusaurus start --port 3001`[39m
+[31mExit status 1[39m

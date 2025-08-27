@@ -1,0 +1,268 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "label": "Next",
+          "banner": null,
+          "badge": false,
+          "className": "docs-version-current",
+          "path": "/light-platform/docs",
+          "tagsPath": "/light-platform/docs/tags",
+          "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs",
+          "editUrlLocalized": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/i18n/en/docusaurus-plugin-content-docs/current",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "/Users/jichangchun/code/personal/light/apps/docs/sidebars.js",
+          "contentPath": "/Users/jichangchun/code/personal/light/apps/docs/docs",
+          "contentPathLocalized": "/Users/jichangchun/code/personal/light/apps/docs/i18n/en/docusaurus-plugin-content-docs/current",
+          "docs": [
+            {
+              "unversionedId": "best-practices/independent-app/index",
+              "id": "best-practices/independent-app/index",
+              "title": "独立应用",
+              "description": "如何使用",
+              "source": "@site/docs/best-practices/independent-app/index.mdx",
+              "sourceDirName": "best-practices/independent-app",
+              "slug": "/best-practices/independent-app/",
+              "permalink": "/light-platform/docs/best-practices/independent-app/",
+              "draft": false,
+              "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/best-practices/independent-app/index.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3,
+                "title": "独立应用"
+              },
+              "sidebar": "bestPracticesSidebar"
+            },
+            {
+              "unversionedId": "components/loading/index",
+              "id": "components/loading/index",
+              "title": "Loading 加载",
+              "description": "加载状态",
+              "source": "@site/docs/components/loading/index.mdx",
+              "sourceDirName": "components/loading",
+              "slug": "/components/loading/",
+              "permalink": "/light-platform/docs/components/loading/",
+              "draft": false,
+              "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/loading/index.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 8,
+              "frontMatter": {
+                "sidebar_position": 8,
+                "title": "Loading 加载"
+              },
+              "sidebar": "componentsSidebar"
+            },
+            {
+              "unversionedId": "guides/contributing",
+              "id": "guides/contributing",
+              "title": "贡献指南",
+              "description": "本指南解释如何为数云 AI UI 组件库做出贡献。我们欢迎每个人的贡献！无论您是修复错误、添加功能还是改进文档，我们都非常感谢您的帮助。",
+              "source": "@site/docs/guides/contributing.md",
+              "sourceDirName": "guides",
+              "slug": "/guides/contributing",
+              "permalink": "/light-platform/docs/guides/contributing",
+              "draft": false,
+              "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/guides/contributing.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "更新日志",
+                "permalink": "/light-platform/docs/intro/changelog"
+              },
+              "next": {
+                "title": "dangerouslyApiKey 说明",
+                "permalink": "/light-platform/docs/guides/dangerously-api-key"
+              }
+            },
+            {
+              "unversionedId": "guides/dangerously-api-key",
+              "id": "guides/dangerously-api-key",
+              "title": "dangerouslyApiKey 说明",
+              "description": "请认真阅读，这很重要 !!! 我们在 useXAgent 、 XRequest 里提供了 dangerouslyApiKey 这里对其做一个详细的说明。",
+              "source": "@site/docs/guides/dangerously-api-key.md",
+              "sourceDirName": "guides",
+              "slug": "/guides/dangerously-api-key",
+              "permalink": "/light-platform/docs/guides/dangerously-api-key",
+              "draft": false,
+              "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/guides/dangerously-api-key.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "dangerouslyApiKey 说明"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "贡献指南",
+                "permalink": "/light-platform/docs/guides/contributing"
+              }
+            },
+            {
+              "unversionedId": "intro/changelog",
+              "id": "intro/changelog",
+              "title": "更新日志",
+              "description": "",
+              "source": "@site/docs/intro/changelog.mdx",
+              "sourceDirName": "intro",
+              "slug": "/intro/changelog",
+              "permalink": "/light-platform/docs/intro/changelog",
+              "draft": false,
+              "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/intro/changelog.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 8,
+              "frontMatter": {
+                "sidebar_position": 8,
+                "title": "更新日志"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "安装",
+                "permalink": "/light-platform/docs/intro/installation"
+              },
+              "next": {
+                "title": "贡献指南",
+                "permalink": "/light-platform/docs/guides/contributing"
+              }
+            },
+            {
+              "unversionedId": "intro/getting-started",
+              "id": "intro/getting-started",
+              "title": "入门指南",
+              "description": "欢迎阅读数云 AI UI 组件文档！本指南将帮助您开始使用我们的组件库。",
+              "source": "@site/docs/intro/getting-started.md",
+              "sourceDirName": "intro",
+              "slug": "/intro/getting-started",
+              "permalink": "/light-platform/docs/intro/getting-started",
+              "draft": false,
+              "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/intro/getting-started.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "next": {
+                "title": "安装",
+                "permalink": "/light-platform/docs/intro/installation"
+              }
+            },
+            {
+              "unversionedId": "intro/installation",
+              "id": "intro/installation",
+              "title": "安装",
+              "description": "本指南提供了数云 AI UI 组件库的详细安装说明。",
+              "source": "@site/docs/intro/installation.md",
+              "sourceDirName": "intro",
+              "slug": "/intro/installation",
+              "permalink": "/light-platform/docs/intro/installation",
+              "draft": false,
+              "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/intro/installation.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "入门指南",
+                "permalink": "/light-platform/docs/intro/getting-started"
+              },
+              "next": {
+                "title": "更新日志",
+                "permalink": "/light-platform/docs/intro/changelog"
+              }
+            }
+          ],
+          "drafts": [],
+          "sidebars": {
+            "tutorialSidebar": [
+              {
+                "type": "category",
+                "label": "介绍",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "intro/getting-started"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "intro/installation"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "intro/changelog"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "指南",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "guides/contributing"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "guides/dangerously-api-key"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ],
+            "componentsSidebar": [
+              {
+                "type": "category",
+                "label": "通用",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "components/loading/index"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ],
+            "bestPracticesSidebar": [
+              {
+                "type": "doc",
+                "id": "best-practices/independent-app/index"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": [
+      {
+        "type": "jsx",
+        "permalink": "/light-platform/",
+        "source": "@site/src/pages/index.tsx"
+      }
+    ]
+  },
+  "docusaurus-plugin-debug": {},
+  "docusaurus-theme-classic": {},
+  "custom-paths-plugin": {},
+  "docusaurus-bootstrap-plugin": {},
+  "docusaurus-mdx-fallback-plugin": {}
+}

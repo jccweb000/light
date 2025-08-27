@@ -1,0 +1,24 @@
+{
+  "unversionedId": "components/config-provider/index",
+  "id": "components/config-provider/index",
+  "title": "ConfigProvider 全局配置",
+  "description": "为组件提供统一的全局化配置。",
+  "source": "@site/docs/components/config-provider/index.mdx",
+  "sourceDirName": "components/config-provider",
+  "slug": "/components/config-provider/",
+  "permalink": "/light-platform/docs/components/config-provider/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/config-provider/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "ConfigProvider 全局配置"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "XStream 流式请求",
+    "permalink": "/light-platform/docs/components/x-stream/"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "@light/base",
+  "version": "0.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "rollup -c -w",
+    "generate-docs": "node scripts/generate-api-docs.mjs"
+  },
+  "author": "Song",
+  "license": "ISC",
+  "description": "",
+  "peerDependencies": {
+    "react": "<=17.0.2",
+    "react-dom": "<=17.0.2"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.11.3",
+    "@emotion/styled": "^11.11.0",
+    "antd": "^5.20.3",
+    "classnames": "^2.5.1",
+    "nanoid": "^5.1.5",
+    "rc-motion": "^2.9.2",
+    "rc-util": "^5.43.0",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/react": "^17.0.85",
+    "@types/react-dom": "^17.0.26",
+    "antd": "^5.20.3",
+    "react": "^17.0.2",
+    "react-docgen": "^8.0.1",
+    "react-dom": "^17.0.2",
+    "rollup": "^4.10.0",
+    "rollup-plugin-dts": "^6.1.0",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

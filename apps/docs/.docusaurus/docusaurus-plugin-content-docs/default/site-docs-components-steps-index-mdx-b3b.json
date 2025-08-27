@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/steps/index",
+  "id": "components/steps/index",
+  "title": "Steps 步骤",
+  "description": "步骤组件，用于展示操作流程的步骤，支持展开收起和自定义内容。",
+  "source": "@site/docs/components/steps/index.mdx",
+  "sourceDirName": "components/steps",
+  "slug": "/components/steps/",
+  "permalink": "/light-platform/docs/components/steps/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/steps/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 16,
+  "frontMatter": {
+    "sidebar_position": 16,
+    "title": "Steps 步骤"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "ThoughtChain 思维链",
+    "permalink": "/light-platform/docs/components/thought-chain/"
+  },
+  "next": {
+    "title": "Loading 加载",
+    "permalink": "/light-platform/docs/components/loading/"
+  }
+}

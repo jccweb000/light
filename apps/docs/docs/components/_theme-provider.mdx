@@ -1,0 +1,223 @@
+---
+sidebar_position: 2
+---
+
+import { Button, ThemeProvider, useTheme } from '@shuyun/ai-ui';
+import ComponentDemo from '@site/src/components/ComponentDemo';
+
+# ThemeProvider
+
+The `ThemeProvider` component provides theming capabilities to your application, including light and dark mode support.
+
+## Import
+
+```tsx
+import { ThemeProvider, useTheme } from '@shuyun/ai-ui';
+```
+
+## Basic Usage
+
+Wrap your application with the `ThemeProvider` to provide theme context to all components.
+
+<ComponentDemo
+    title="Basic ThemeProvider"
+    description="Simple example of ThemeProvider usage."
+    tsx={`
+import React from 'react';
+import { ThemeProvider, Button } from '@shuyun/ai-ui';
+
+function App() {
+return (
+
+<ThemeProvider>
+  <Button>Themed Button</Button>
+</ThemeProvider>
+); } `}
+
+>
+
+<Button>Themed Button</Button>
+
+  </ComponentDemo>
+
+## Theme Switching
+
+The `ThemeProvider` supports switching between light and dark modes. Use the `useTheme` hook to access the current theme and toggle functions.
+
+  <ComponentDemo
+    title="Theme Switching"
+    description="Toggle between light and dark mode."
+    showThemeToggle={true}
+    tsx={`
+import React from 'react';
+import { ThemeProvider, Button, useTheme } from '@shuyun/ai-ui';
+
+function ThemeToggleExample() {
+// Access the theme context
+const { colorMode, toggleColorMode } = useTheme();
+
+return (
+
+<div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+  <div>Current theme: {colorMode}</div>
+  <Button onClick={toggleColorMode}>Switch to {colorMode === 'light' ? 'Dark' : 'Light'} Mode</Button>
+  <div
+    style={{
+      padding: '16px',
+      background: colorMode === 'light' ? '#f5f5f5' : '#333',
+      color: colorMode === 'light' ? '#333' : '#fff',
+      borderRadius: '4px',
+    }}
+  >
+    This box changes with the theme
+  </div>
+</div>
+); }
+
+function App() {
+return (
+
+<ThemeProvider>
+  <ThemeToggleExample />
+</ThemeProvider>
+); } `}
+
+>
+
+    <ThemeToggleDemo />
+
+  </ComponentDemo>
+
+## Setting an Initial Color Mode
+
+You can specify an initial color mode for your application.
+
+  <ComponentDemo
+    title="Initial Dark Mode"
+    description="ThemeProvider initialized with dark mode."
+    showThemeToggle={true}
+    tsx={`
+import React from 'react';
+import { ThemeProvider, Button } from '@shuyun/ai-ui';
+
+function App() {
+return (
+
+<ThemeProvider initialColorMode='dark'>
+  <Button>Dark Mode Button</Button>
+</ThemeProvider>
+); } `}
+
+>
+
+    <Button>Dark Mode Button</Button>
+
+  </ComponentDemo>
+
+## Using the Theme in Custom Components
+
+The `useTheme` hook gives you access to the current theme values for use in your own components.
+
+  <ComponentDemo
+    title="Using Theme Values"
+    description="Access theme properties to style your components."
+    tsx={`
+import React from 'react';
+import { ThemeProvider, useTheme } from '@shuyun/ai-ui';
+
+function CustomThemedComponent() {
+const { theme } = useTheme();
+
+return (
+
+<div
+  style={{
+    padding: theme.spacing(2),
+    borderRadius: theme.radii.medium,
+    backgroundColor: theme.colors.background.light,
+    color: theme.colors.text.primary,
+    boxShadow: theme.shadows.medium,
+    fontFamily: theme.typography.fontFamily,
+    fontSize: theme.typography.fontSize.md,
+  }}
+>
+  <h3 style={{ color: theme.colors.primary }}>Themed Component</h3>
+  <p>This component is styled using theme values</p>
+</div>
+); }
+
+function App() {
+return (
+
+<ThemeProvider>
+  <CustomThemedComponent />
+</ThemeProvider>
+); } `}
+
+>
+
+    <CustomThemedComponent />
+
+  </ComponentDemo>
+
+## API Reference
+
+### ThemeProvider Props
+
+| Name               | Type                | Default   | Description                                       |
+| ------------------ | ------------------- | --------- | ------------------------------------------------- |
+| `initialColorMode` | `'light' \| 'dark'` | `'light'` | The initial color mode for the theme.             |
+| `children`         | `ReactNode`         |           | The components to be rendered with theme context. |
+
+### useTheme Hook
+
+The `useTheme` hook returns an object with the following properties:
+
+| Name              | Type                                | Description                                      |
+| ----------------- | ----------------------------------- | ------------------------------------------------ |
+| `theme`           | `ShuyunTheme`                       | The current theme object with all theme values.  |
+| `colorMode`       | `'light' \| 'dark'`                 | The current color mode.                          |
+| `toggleColorMode` | `() => void`                        | Function to toggle between light and dark modes. |
+| `setColorMode`    | `(mode: 'light' \| 'dark') => void` | Function to set the color mode directly.         |
+
+export function ThemeToggleDemo() {
+  const { mode, toggleMode } = useTheme();
+
+return (
+
+<div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+  <div>Current theme: {mode}</div>
+  <Button onClick={toggleMode}>Switch to {mode === 'light' ? 'Dark' : 'Light'} Mode</Button>
+  <div
+    style={{
+      padding: '16px',
+      background: mode === 'light' ? '#f5f5f5' : '#333',
+      color: mode === 'light' ? '#333' : '#fff',
+      borderRadius: '4px',
+    }}
+  >
+    This box changes with the theme
+  </div>
+</div>
+); }
+
+export function CustomThemedComponent() {
+  const { theme } = useTheme();
+
+return (
+
+<div
+  style={{
+    padding: theme.spacing(2),
+    borderRadius: theme.radii.medium,
+    backgroundColor: theme.colors.background.light,
+    color: theme.colors.text.primary,
+    boxShadow: theme.shadows.medium,
+    fontFamily: theme.typography.fontFamily,
+    fontSize: theme.typography.fontSize.md,
+  }}
+>
+  <h3 style={{ color: theme.colors.primary }}>Themed Component</h3>
+  <p>This component is styled using theme values</p>
+</div>
+); }

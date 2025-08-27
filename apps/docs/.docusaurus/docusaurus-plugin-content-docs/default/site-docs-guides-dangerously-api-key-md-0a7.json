@@ -1,0 +1,22 @@
+{
+  "unversionedId": "guides/dangerously-api-key",
+  "id": "guides/dangerously-api-key",
+  "title": "dangerouslyApiKey 说明",
+  "description": "请认真阅读，这很重要 !!! 我们在 useXAgent 、 XRequest 里提供了 dangerouslyApiKey 这里对其做一个详细的说明。",
+  "source": "@site/docs/guides/dangerously-api-key.md",
+  "sourceDirName": "guides",
+  "slug": "/guides/dangerously-api-key",
+  "permalink": "/light-platform/docs/guides/dangerously-api-key",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/guides/dangerously-api-key.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "dangerouslyApiKey 说明"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "贡献指南",
+    "permalink": "/light-platform/docs/guides/contributing"
+  }
+}

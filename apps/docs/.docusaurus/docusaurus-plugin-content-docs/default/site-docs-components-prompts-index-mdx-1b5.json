@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/prompts/index",
+  "id": "components/prompts/index",
+  "title": "Prompts 提示集",
+  "description": "用于显示一组与当前上下文相关的预定义的问题或建议。",
+  "source": "@site/docs/components/prompts/index.mdx",
+  "sourceDirName": "components/prompts",
+  "slug": "/components/prompts/",
+  "permalink": "/light-platform/docs/components/prompts/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/prompts/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "sidebar_position": 7,
+    "title": "Prompts 提示集"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "Loading 加载",
+    "permalink": "/light-platform/docs/components/loading/"
+  },
+  "next": {
+    "title": "Sender 发送框",
+    "permalink": "/light-platform/docs/components/sender/"
+  }
+}

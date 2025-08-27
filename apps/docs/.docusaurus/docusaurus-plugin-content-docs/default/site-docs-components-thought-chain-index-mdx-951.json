@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/thought-chain/index",
+  "id": "components/thought-chain/index",
+  "title": "ThoughtChain 思维链",
+  "description": "思维链组件用于可视化和追踪 Agent 对 Actions 和 Tools 的调用链。",
+  "source": "@site/docs/components/thought-chain/index.mdx",
+  "sourceDirName": "components/thought-chain",
+  "slug": "/components/thought-chain/",
+  "permalink": "/light-platform/docs/components/thought-chain/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/thought-chain/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 10,
+  "frontMatter": {
+    "sidebar_position": 10,
+    "title": "ThoughtChain 思维链"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "Conversations 管理对话",
+    "permalink": "/light-platform/docs/components/conversations/"
+  },
+  "next": {
+    "title": "Steps 步骤",
+    "permalink": "/light-platform/docs/components/steps/"
+  }
+}

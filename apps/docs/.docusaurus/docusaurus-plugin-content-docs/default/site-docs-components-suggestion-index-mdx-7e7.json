@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/suggestion/index",
+  "id": "components/suggestion/index",
+  "title": "Suggestion 快捷指令",
+  "description": "用于给予用户快捷提示的组件",
+  "source": "@site/docs/components/suggestion/index.mdx",
+  "sourceDirName": "components/suggestion",
+  "slug": "/components/suggestion/",
+  "permalink": "/light-platform/docs/components/suggestion/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/suggestion/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "sidebar_position": 9,
+    "title": "Suggestion 快捷指令"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "Sender 发送框",
+    "permalink": "/light-platform/docs/components/sender/"
+  },
+  "next": {
+    "title": "Attachments 输入附件",
+    "permalink": "/light-platform/docs/components/attachments/"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "unversionedId": "intro/changelog",
+  "id": "intro/changelog",
+  "title": "更新日志",
+  "description": "",
+  "source": "@site/docs/intro/changelog.mdx",
+  "sourceDirName": "intro",
+  "slug": "/intro/changelog",
+  "permalink": "/light-platform/docs/intro/changelog",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/intro/changelog.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8,
+    "title": "更新日志"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "安装",
+    "permalink": "/light-platform/docs/intro/installation"
+  },
+  "next": {
+    "title": "贡献指南",
+    "permalink": "/light-platform/docs/guides/contributing"
+  }
+}

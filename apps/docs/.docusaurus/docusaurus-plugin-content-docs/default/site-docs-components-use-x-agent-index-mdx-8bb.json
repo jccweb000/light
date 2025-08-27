@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/use-x-agent/index",
+  "id": "components/use-x-agent/index",
+  "title": "useXAgent 模型调度",
+  "description": "用于模型调度的 Agent 钩子。",
+  "source": "@site/docs/components/use-x-agent/index.mdx",
+  "sourceDirName": "components/use-x-agent",
+  "slug": "/components/use-x-agent/",
+  "permalink": "/light-platform/docs/components/use-x-agent/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/use-x-agent/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 11,
+  "frontMatter": {
+    "sidebar_position": 11,
+    "title": "useXAgent 模型调度"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "Attachments 输入附件",
+    "permalink": "/light-platform/docs/components/attachments/"
+  },
+  "next": {
+    "title": "useXChat 数据管理",
+    "permalink": "/light-platform/docs/components/use-x-chat/"
+  }
+}

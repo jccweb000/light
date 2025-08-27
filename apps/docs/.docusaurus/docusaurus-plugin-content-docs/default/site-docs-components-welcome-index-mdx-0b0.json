@@ -1,0 +1,24 @@
+{
+  "unversionedId": "components/welcome/index",
+  "id": "components/welcome/index",
+  "title": "Welcome 欢迎组件",
+  "description": "清晰传达给用户可实现的意图范围和预期功能。",
+  "source": "@site/docs/components/welcome/index.mdx",
+  "sourceDirName": "components/welcome",
+  "slug": "/components/welcome/",
+  "permalink": "/light-platform/docs/components/welcome/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/welcome/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 13,
+  "frontMatter": {
+    "sidebar_position": 13,
+    "title": "Welcome 欢迎组件"
+  },
+  "sidebar": "componentsSidebar",
+  "next": {
+    "title": "Bubble 对话气泡",
+    "permalink": "/light-platform/docs/components/bubble/"
+  }
+}

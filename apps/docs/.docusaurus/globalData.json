@@ -1,0 +1,75 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/light-platform/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/light-platform/docs",
+          "mainDocId": "intro/getting-started",
+          "docs": [
+            {
+              "id": "best-practices/independent-app/index",
+              "path": "/light-platform/docs/best-practices/independent-app/",
+              "sidebar": "bestPracticesSidebar"
+            },
+            {
+              "id": "components/loading/index",
+              "path": "/light-platform/docs/components/loading/",
+              "sidebar": "componentsSidebar"
+            },
+            {
+              "id": "guides/contributing",
+              "path": "/light-platform/docs/guides/contributing",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "guides/dangerously-api-key",
+              "path": "/light-platform/docs/guides/dangerously-api-key",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro/changelog",
+              "path": "/light-platform/docs/intro/changelog",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro/getting-started",
+              "path": "/light-platform/docs/intro/getting-started",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro/installation",
+              "path": "/light-platform/docs/intro/installation",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/light-platform/docs/intro/getting-started",
+                "label": "intro/getting-started"
+              }
+            },
+            "componentsSidebar": {
+              "link": {
+                "path": "/light-platform/docs/components/loading/",
+                "label": "components/loading/index"
+              }
+            },
+            "bestPracticesSidebar": {
+              "link": {
+                "path": "/light-platform/docs/best-practices/independent-app/",
+                "label": "best-practices/independent-app/index"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

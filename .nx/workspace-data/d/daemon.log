@@ -1,0 +1,921 @@
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.107Z - Started listening on: /private/var/folders/3w/brf70s7s2719w968hkmwdkrc0000gn/T/9238644c6453b94e1193/d.sock
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.110Z - [WATCHER]: Subscribed to changes within: /Users/jichangchun/code/personal/light (native)
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.111Z - Established a connection. Number of open connections: 1
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.111Z - Established a connection. Number of open connections: 2
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.112Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.120Z - Time taken for 'loadSpecifiedNxPlugins' 1.1478750705718994ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.120Z - Closed a connection. Number of open connections: 1
+Time for 'plugin worker 58043 code loading' 1.1628339290618896
+Time for 'plugin worker 58044 code loading' 1.1837501525878906
+Time for 'plugin worker 58045 code loading' 1.2290840148925781
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.169Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.234Z - Time taken for 'Load Nx Plugin: /Users/jichangchun/code/personal/light/node_modules/.pnpm/nx@21.4.1/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 120.63925004005432ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.242Z - Time taken for 'Load Nx Plugin: /Users/jichangchun/code/personal/light/node_modules/.pnpm/nx@21.4.1/node_modules/nx/src/plugins/package-json' 128.24820804595947ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.250Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.251Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.251Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.252Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.255Z - Time taken for 'loadDefaultNxPlugins' 137.1487090587616ms
+Time for 'nx/core/project-json:createNodes' 0.3007090091705322
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 79.46099996566772
+Time for 'nx/core/package-json:createNodes' 602.9493329524994
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.872Z - Time taken for 'build-project-configs' 609.3632919788361ms
+Time for 'build typescript dependencies' 29.600625038146973
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.927Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.927Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.927Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.927Z - Time taken for 'total for creating and serializing project graph' 814.716833114624ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.929Z - Done responding to the client project-graph
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.930Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 815. Response time: 3.
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.935Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.935Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.935Z - Handled PRE_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.935Z - Time taken for 'preTasksExecution' 0.27466702461242676ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:18.999Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 2
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14517544675230001010" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "1925648334264695354"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14517544675230001010" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "1925648334264695354"
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:19.012Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:19.013Z - Done responding to the client handleHashTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:19.013Z - Handled HASH_TASKS. Handling time: 13. Response time: 1.
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:19.062Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:19.062Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:19.062Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 14. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:20.201Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:20.201Z - Done responding to the client recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:20.201Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.456Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.456Z - [WATCHER]: 6 file(s) created or restored, 0 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.557Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.557Z - [REQUEST]: packages/base/dist/esm/index.js.map,packages/base/dist/esm/index.js,packages/base/dist/esm/components/loading/index.js.map,packages/base/dist/esm/components/loading/index.d.ts,packages/base/dist/esm/components/loading/index.js,packages/base/dist/esm/index.d.ts
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.557Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.560Z - Time taken for 'hash changed files from watcher' 0.34491610527038574ms
+Time for 'nx/core/project-json:createNodes' 0.16637492179870605
+Time for 'nx/core/package-json:createNodes' 2.612959146499634
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.076792001724243
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.570Z - Time taken for 'build-project-configs' 9.859083890914917ms
+Time for 'build typescript dependencies' 1.1783339977264404
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.588Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.588Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.588Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.588Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.588Z - Time taken for 'total execution time for createProjectGraph()' 14.454749822616577ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.890Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.890Z - [WATCHER]: 6 file(s) created or restored, 0 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.991Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.991Z - [REQUEST]: packages/base/dist/cjs/index.d.ts,packages/base/dist/cjs/components/loading/index.js,packages/base/dist/cjs/index.js,packages/base/dist/cjs/components/loading/index.d.ts,packages/base/dist/cjs/index.js.map,packages/base/dist/cjs/components/loading/index.js.map
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.991Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:21.993Z - Time taken for 'hash changed files from watcher' 0.27295804023742676ms
+Time for 'nx/core/project-json:createNodes' 0.40816712379455566
+Time for 'nx/core/package-json:createNodes' 1.9668750762939453
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.424208164215088
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:22.005Z - Time taken for 'build-project-configs' 9.980666160583496ms
+Time for 'build typescript dependencies' 1.2269999980926514
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:22.030Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:22.031Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:22.031Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:22.031Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:55:22.031Z - Time taken for 'total execution time for createProjectGraph()' 22.64199995994568ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:03.585Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:03.585Z - Done responding to the client handleRecordTaskRuns
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:03.585Z - Handled RECORD_TASK_RUNS. Handling time: 1. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:03.587Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:03.587Z - Done responding to the client recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:03.587Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:03.588Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:03.588Z - Done responding to the client handleGetFlakyTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:03.588Z - Handled GET_FLAKY_TASKS. Handling time: 1. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:04.206Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:04.206Z - Done responding to the client handleRunPostTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:04.206Z - Handled POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:04.206Z - Time taken for 'postTasksExecution' 0.12616610527038574ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:56:04.210Z - Closed a connection. Number of open connections: 0
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:30.832Z - [WATCHER]: apps/docs/package.json was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:30.832Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.035Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.035Z - [REQUEST]: apps/docs/package.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.035Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.037Z - Time taken for 'hash changed files from watcher' 0.17479205131530762ms
+Time for 'nx/core/project-json:createNodes' 0.6313748359680176
+Time for 'nx/core/package-json:createNodes' 3.696333885192871
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.634459018707275
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.054Z - Time taken for 'build-project-configs' 13.92341685295105ms
+Time for 'build typescript dependencies' 3.0505001544952393
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.080Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.080Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.080Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.080Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:31.080Z - Time taken for 'total execution time for createProjectGraph()' 22.934417009353638ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.247Z - [WATCHER]: _tmp_58732_c8a255da35373a839d45936560634c0b was deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.247Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.648Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.649Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.649Z - [REQUEST]: _tmp_58732_c8a255da35373a839d45936560634c0b
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.650Z - Time taken for 'hash changed files from watcher' 0.0598750114440918ms
+Time for 'nx/core/project-json:createNodes' 0.9229578971862793
+Time for 'nx/core/package-json:createNodes' 2.0195000171661377
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 7.138667106628418
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.665Z - Time taken for 'build-project-configs' 12.736500024795532ms
+Time for 'build typescript dependencies' 0.020917177200317383
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.683Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.683Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.683Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.683Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:45.683Z - Time taken for 'total execution time for createProjectGraph()' 14.653958082199097ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:53.948Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:56.428Z - [WATCHER]: _tmp_58830_4d59f08601607ca4b22f6fd5f53f899d was deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:56.428Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.228Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.228Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.228Z - [REQUEST]: _tmp_58830_4d59f08601607ca4b22f6fd5f53f899d
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.230Z - Time taken for 'hash changed files from watcher' 0.06687498092651367ms
+Time for 'nx/core/project-json:createNodes' 0.40337491035461426
+Time for 'nx/core/package-json:createNodes' 2.1917078495025635
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 5.791290998458862
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.243Z - Time taken for 'build-project-configs' 11.219040870666504ms
+Time for 'build typescript dependencies' 0.011875152587890625
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.265Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.265Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.265Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.265Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:57:57.265Z - Time taken for 'total execution time for createProjectGraph()' 19.65387511253357ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:59:00.291Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:59:00.291Z - [WATCHER]: Stopping the watcher for /Users/jichangchun/code/personal/light (sources)
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:59:00.292Z - [WATCHER]: Stopping the watcher for /Users/jichangchun/code/personal/light (outputs)
+[NX v21.4.1 Daemon Server] - 2025-08-26T10:59:00.295Z - Server stopped because: "LOCK_FILES_CHANGED"
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.562Z - Started listening on: /private/var/folders/3w/brf70s7s2719w968hkmwdkrc0000gn/T/9238644c6453b94e1193/d.sock
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.564Z - [WATCHER]: Subscribed to changes within: /Users/jichangchun/code/personal/light (native)
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.565Z - Established a connection. Number of open connections: 1
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.565Z - Established a connection. Number of open connections: 2
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.566Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.573Z - Time taken for 'loadSpecifiedNxPlugins' 0.544374942779541ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.573Z - Closed a connection. Number of open connections: 1
+Time for 'plugin worker 61318 code loading' 1.0203750133514404
+Time for 'plugin worker 61319 code loading' 0.939500093460083
+Time for 'plugin worker 61320 code loading' 0.9436659812927246
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.624Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.686Z - Time taken for 'Load Nx Plugin: /Users/jichangchun/code/personal/light/node_modules/.pnpm/nx@21.4.1/node_modules/nx/src/plugins/package-json' 119.029541015625ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.686Z - Time taken for 'Load Nx Plugin: /Users/jichangchun/code/personal/light/node_modules/.pnpm/nx@21.4.1/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 119.23770904541016ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.702Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.702Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.702Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.703Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.707Z - Time taken for 'loadDefaultNxPlugins' 135.29745888710022ms
+Time for 'nx/core/project-json:createNodes' 0.5615420341491699
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 78.88420820236206
+Time for 'nx/core/package-json:createNodes' 198.15091705322266
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.919Z - Time taken for 'build-project-configs' 204.1898329257965ms
+Time for 'build typescript dependencies' 10.34737491607666
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.957Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.957Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.957Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.958Z - Time taken for 'total for creating and serializing project graph' 391.09037494659424ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.959Z - Done responding to the client project-graph
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.959Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 391. Response time: 2.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.964Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.964Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.964Z - Handled PRE_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:02.964Z - Time taken for 'preTasksExecution' 0.2455000877380371ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:03.030Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 2
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14517544675230001010" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "1925648334264695354"
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:03.044Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:03.045Z - Done responding to the client handleHashTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:03.045Z - Handled HASH_TASKS. Handling time: 14. Response time: 1.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:03.093Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:03.093Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:03.093Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 15. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.730Z - [WATCHER]: 36 file(s) created or restored, 0 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.731Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.832Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.832Z - [REQUEST]: apps/docs/.docusaurus/site-metadata.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-suggestion-index-mdx-7e7.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-conversations-index-mdx-942.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-steps-index-mdx-b3b.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/version-current-metadata-prop-751.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-welcome-index-mdx-0b0.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-thought-chain-index-mdx-951.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-loading-index-mdx-0a0.json,apps/docs/.docusaurus/docusaurus.config.mjs,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-x-stream-index-mdx-9ce.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-intro-changelog-mdx-fde.json,apps/docs/.docusaurus/docusaurus-plugin-debug/default/docusaurus-debug-all-content-673.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-x-request-index-mdx-43c.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-intro-getting-started-md-791.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-bubble-index-mdx-043.json,apps/docs/.docusaurus/docusaurus-plugin-debug/default/plugin-route-context-module-100.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-best-practices-independent-app-index-mdx-2a8.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-prompts-index-mdx-1b5.json,apps/docs/.docusaurus/routes.js,apps/docs/.docusaurus/DONT-EDIT-THIS-FOLDER,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-use-x-chat-index-mdx-f73.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-config-provider-index-mdx-4ca.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/plugin-route-context-module-100.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-guides-contributing-md-d43.json,apps/docs/.docusaurus/registry.js,apps/docs/.docusaurus/routesChunkNames.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-sender-index-mdx-aaf.json,apps/docs/.docusaurus/client-modules.js,apps/docs/.docusaurus/globalData.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-attachments-index-mdx-d0f.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-intro-installation-md-39d.json,apps/docs/.docusaurus/docusaurus-plugin-content-pages/default/plugin-route-context-module-100.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-guides-dangerously-api-key-md-0a7.json,apps/docs/.docusaurus/codeTranslations.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-use-x-agent-index-mdx-8bb.json,apps/docs/.docusaurus/i18n.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.832Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.834Z - Time taken for 'hash changed files from watcher' 0.8289589881896973ms
+Time for 'nx/core/project-json:createNodes' 0.22829198837280273
+Time for 'nx/core/package-json:createNodes' 2.838667154312134
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.569000005722046
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.846Z - Time taken for 'build-project-configs' 9.624624967575073ms
+Time for 'build typescript dependencies' 2.1129159927368164
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.867Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.867Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.867Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.867Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:04.867Z - Time taken for 'total execution time for createProjectGraph()' 16.51241683959961ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.188Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.188Z - [WATCHER]: 0 file(s) created or restored, 6 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.390Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.390Z - [REQUEST]: packages/base/dist/esm/index.d.ts,packages/base/dist/esm/components/loading/index.js.map,packages/base/dist/esm/index.js.map,packages/base/dist/esm/index.js,packages/base/dist/esm/components/loading/index.d.ts,packages/base/dist/esm/components/loading/index.js
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.390Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.392Z - Time taken for 'hash changed files from watcher' 0.30470800399780273ms
+Time for 'nx/core/project-json:createNodes' 0.15570807456970215
+Time for 'nx/core/package-json:createNodes' 2.326082944869995
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.091415882110596
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.403Z - Time taken for 'build-project-configs' 9.300582885742188ms
+Time for 'build typescript dependencies' 0.013666868209838867
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.428Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.428Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.428Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.428Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.428Z - Time taken for 'total execution time for createProjectGraph()' 20.985708951950073ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.821Z - [WATCHER]: 0 file(s) created or restored, 6 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:05.822Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.222Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.222Z - [REQUEST]: packages/base/dist/cjs/index.js,packages/base/dist/cjs/components/loading/index.d.ts,packages/base/dist/cjs/components/loading/index.js,packages/base/dist/cjs/components/loading/index.js.map,packages/base/dist/cjs/index.d.ts,packages/base/dist/cjs/index.js.map
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.222Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.224Z - Time taken for 'hash changed files from watcher' 0.2367081642150879ms
+Time for 'nx/core/project-json:createNodes' 0.2324998378753662
+Time for 'nx/core/package-json:createNodes' 2.102458953857422
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 3.5346250534057617
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.233Z - Time taken for 'build-project-configs' 8.239749908447266ms
+Time for 'build typescript dependencies' 0.010416984558105469
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.248Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.248Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.248Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.248Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:08:06.248Z - Time taken for 'total execution time for createProjectGraph()' 11.001291036605835ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.126Z - [WATCHER]: 0 file(s) created or restored, 0 file(s) modified, 4 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.127Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.208Z - [WATCHER]: apps/docs/docs/components/conversations was deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.208Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.929Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.929Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.929Z - [REQUEST]: apps/docs/docs/components/attachments,apps/docs/docs/components/config-provider,apps/docs/docs/components/bubble,apps/docs/docs/components/Button,apps/docs/docs/components/conversations
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.930Z - Time taken for 'hash changed files from watcher' 0.2629580497741699ms
+Time for 'nx/core/project-json:createNodes' 1.068458080291748
+Time for 'nx/core/package-json:createNodes' 4.826625108718872
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 7.636708974838257
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.949Z - Time taken for 'build-project-configs' 14.458250045776367ms
+Time for 'build typescript dependencies' 0.014374971389770508
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.978Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.979Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.979Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.979Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:37.980Z - Time taken for 'total execution time for createProjectGraph()' 26.946874856948853ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:50.320Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:50.320Z - [WATCHER]: 0 file(s) created or restored, 0 file(s) modified, 6 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:50.379Z - [WATCHER]: 0 file(s) created or restored, 0 file(s) modified, 4 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:50.379Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.922Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.922Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.922Z - [REQUEST]: apps/docs/docs/components/prompts,apps/docs/docs/components/sender,apps/docs/docs/components/thought-chain,apps/docs/docs/components/use-x-agent,apps/docs/docs/components/steps,apps/docs/docs/components/suggestion,apps/docs/docs/components/x-request,apps/docs/docs/components/welcome,apps/docs/docs/components/x-stream,apps/docs/docs/components/use-x-chat
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.924Z - Time taken for 'hash changed files from watcher' 0.42100000381469727ms
+Time for 'nx/core/project-json:createNodes' 0.30529212951660156
+Time for 'nx/core/package-json:createNodes' 4.76545786857605
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 11.143125057220459
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.949Z - Time taken for 'build-project-configs' 21.58412504196167ms
+Time for 'build typescript dependencies' 0.02741694450378418
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.973Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.973Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.973Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.973Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:09:51.973Z - Time taken for 'total execution time for createProjectGraph()' 21.200541973114014ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:44.321Z - [WATCHER]: apps/docs/docusaurus.config.js was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:44.322Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.523Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.523Z - [REQUEST]: apps/docs/docusaurus.config.js
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.523Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.525Z - Time taken for 'hash changed files from watcher' 0.13216590881347656ms
+Time for 'nx/core/project-json:createNodes' 0.5281660556793213
+Time for 'nx/core/package-json:createNodes' 4.568541049957275
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.689000129699707
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.541Z - Time taken for 'build-project-configs' 12.943458080291748ms
+Time for 'build typescript dependencies' 2.6564998626708984
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.567Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.567Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.567Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.567Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:11:47.567Z - Time taken for 'total execution time for createProjectGraph()' 23.17758297920227ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:53.434Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/code/index.tsx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:53.434Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.837Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.838Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/index.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.838Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.840Z - Time taken for 'hash changed files from watcher' 0.2377920150756836ms
+Time for 'nx/core/project-json:createNodes' 1.3980419635772705
+Time for 'nx/core/package-json:createNodes' 5.23199987411499
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 10.608500003814697
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.864Z - Time taken for 'build-project-configs' 20.08387517929077ms
+Time for 'build typescript dependencies' 2.517667055130005
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.891Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.892Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.892Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.893Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:14:59.893Z - Time taken for 'total execution time for createProjectGraph()' 22.951916933059692ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:01.066Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/code/index.tsx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:01.066Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.466Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.467Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/index.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.467Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.469Z - Time taken for 'hash changed files from watcher' 0.18962502479553223ms
+Time for 'nx/core/project-json:createNodes' 0.319957971572876
+Time for 'nx/core/package-json:createNodes' 3.829416036605835
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 8.536875009536743
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.489Z - Time taken for 'build-project-configs' 18.930290937423706ms
+Time for 'build typescript dependencies' 1.9982078075408936
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.513Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.513Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.513Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.513Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:07.513Z - Time taken for 'total execution time for createProjectGraph()' 18.63066601753235ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:15.047Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/code/context.tsx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:15.048Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.449Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.449Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/context.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.449Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.451Z - Time taken for 'hash changed files from watcher' 0.14241600036621094ms
+Time for 'nx/core/project-json:createNodes' 0.6595001220703125
+Time for 'nx/core/package-json:createNodes' 4.055707931518555
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 5.159584045410156
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.465Z - Time taken for 'build-project-configs' 10.898250102996826ms
+Time for 'build typescript dependencies' 2.486875057220459
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.492Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.492Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.492Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.492Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:15:21.492Z - Time taken for 'total execution time for createProjectGraph()' 24.015416145324707ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:37.159Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/code/menu.tsx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:37.159Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.561Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.561Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/menu.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.561Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.563Z - Time taken for 'hash changed files from watcher' 0.19087505340576172ms
+Time for 'nx/core/project-json:createNodes' 0.40929222106933594
+Time for 'nx/core/package-json:createNodes' 3.0009591579437256
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.650125026702881
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.580Z - Time taken for 'build-project-configs' 12.728083848953247ms
+Time for 'build typescript dependencies' 1.5342919826507568
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.603Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.603Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.603Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.603Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:16:43.603Z - Time taken for 'total execution time for createProjectGraph()' 20.674916982650757ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:31.600Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/code/chat.tsx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:31.600Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.002Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.003Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/chat.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.003Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.006Z - Time taken for 'hash changed files from watcher' 0.2481248378753662ms
+Time for 'nx/core/project-json:createNodes' 1.9019579887390137
+Time for 'nx/core/package-json:createNodes' 7.195874929428101
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 12.041749954223633
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.035Z - Time taken for 'build-project-configs' 27.586582899093628ms
+Time for 'build typescript dependencies' 2.2373340129852295
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.061Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.061Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.061Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.061Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:18:38.061Z - Time taken for 'total execution time for createProjectGraph()' 20.844417095184326ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:15.355Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/index.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:15.355Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.758Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.759Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/index.mdx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.759Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.761Z - Time taken for 'hash changed files from watcher' 0.22637486457824707ms
+Time for 'nx/core/project-json:createNodes' 0.679542064666748
+Time for 'nx/core/package-json:createNodes' 5.230166912078857
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 8.708125114440918
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.783Z - Time taken for 'build-project-configs' 16.70391583442688ms
+Time for 'build typescript dependencies' 1.7886250019073486
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.816Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.816Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.816Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.816Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:21.816Z - Time taken for 'total execution time for createProjectGraph()' 30.675416946411133ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:30.994Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/code/chat.tsx was deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:30.994Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:31.055Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/code/context.tsx was deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:31.055Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.397Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.397Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.397Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/chat.tsx,apps/docs/docs/best-practices/independent-app/code/context.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.399Z - Time taken for 'hash changed files from watcher' 0.12208390235900879ms
+Time for 'nx/core/project-json:createNodes' 0.7532501220703125
+Time for 'nx/core/package-json:createNodes' 3.710125207901001
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 7.745750188827515
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.418Z - Time taken for 'build-project-configs' 16.346874952316284ms
+Time for 'build typescript dependencies' 0.0210421085357666
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.444Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.444Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.445Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.445Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:37.445Z - Time taken for 'total execution time for createProjectGraph()' 22.8975830078125ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.370Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.374Z - [WATCHER]: 2 file(s) created or restored, 0 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.475Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.475Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/chat.tsx,apps/docs/docs/best-practices/independent-app/code/context.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.475Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.477Z - Time taken for 'hash changed files from watcher' 0.23054194450378418ms
+Time for 'nx/core/project-json:createNodes' 0.2501251697540283
+Time for 'nx/core/package-json:createNodes' 2.3032498359680176
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.243124961853027
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.498Z - Time taken for 'build-project-configs' 18.485333919525146ms
+Time for 'build typescript dependencies' 2.228708028793335
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.525Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.525Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.525Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.525Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:40.525Z - Time taken for 'total execution time for createProjectGraph()' 23.52654194831848ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.199Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/code/chat.tsx was deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.199Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.400Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.400Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.400Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/chat.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.402Z - Time taken for 'hash changed files from watcher' 0.0782921314239502ms
+Time for 'nx/core/project-json:createNodes' 0.25008296966552734
+Time for 'nx/core/package-json:createNodes' 1.947624921798706
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 3.7684578895568848
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.413Z - Time taken for 'build-project-configs' 8.73104190826416ms
+Time for 'build typescript dependencies' 0.013000011444091797
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.436Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.436Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.436Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.436Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:46.436Z - Time taken for 'total execution time for createProjectGraph()' 20.617666006088257ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.466Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.466Z - [WATCHER]: 0 file(s) created or restored, 0 file(s) modified, 3 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.867Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.867Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.867Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/setting-modal.tsx,apps/docs/docs/best-practices/independent-app/code/reasoning-content.tsx,apps/docs/docs/best-practices/independent-app/code/placeholder-node.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.868Z - Time taken for 'hash changed files from watcher' 0.11283302307128906ms
+Time for 'nx/core/project-json:createNodes' 0.5409159660339355
+Time for 'nx/core/package-json:createNodes' 1.630958080291748
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.501666069030762
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.884Z - Time taken for 'build-project-configs' 13.675709009170532ms
+Time for 'build typescript dependencies' 0.010959148406982422
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.900Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.900Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.900Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.900Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:52.900Z - Time taken for 'total execution time for createProjectGraph()' 13.545375108718872ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:58.793Z - [WATCHER]: apps/docs/docs/best-practices/independent-app/code/menu.tsx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:58.796Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.597Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.597Z - [REQUEST]: apps/docs/docs/best-practices/independent-app/code/menu.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.597Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.599Z - Time taken for 'hash changed files from watcher' 0.18829107284545898ms
+Time for 'nx/core/project-json:createNodes' 0.22412490844726562
+Time for 'nx/core/package-json:createNodes' 2.3021249771118164
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.705083131790161
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.613Z - Time taken for 'build-project-configs' 12.510416030883789ms
+Time for 'build typescript dependencies' 0.009792089462280273
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.636Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.636Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.636Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.636Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:19:59.636Z - Time taken for 'total execution time for createProjectGraph()' 18.317458152770996ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.081Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.082Z - Done responding to the client recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.082Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 1.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.104Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.104Z - Done responding to the client recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.104Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.107Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.107Z - Done responding to the client handleRecordTaskRuns
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.107Z - Handled RECORD_TASK_RUNS. Handling time: 1. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.108Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.108Z - Done responding to the client handleGetFlakyTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:31.108Z - Handled GET_FLAKY_TASKS. Handling time: 1. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.360Z - Established a connection. Number of open connections: 2
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.360Z - Established a connection. Number of open connections: 3
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.361Z - Closed a connection. Number of open connections: 2
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.361Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.361Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.361Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.362Z - Time taken for 'total for creating and serializing project graph' 0.2102499008178711ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.365Z - Done responding to the client project-graph
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.365Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 4.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.369Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.369Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.369Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.369Z - Time taken for 'preTasksExecution' 0.1337909698486328ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.433Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 2
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14517544675230001010" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "1925648334264695354"
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.448Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.448Z - Done responding to the client handleHashTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.448Z - Handled HASH_TASKS. Handling time: 16. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.483Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.483Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:35.483Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:36.964Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:36.964Z - Done responding to the client recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:36.964Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.674Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.675Z - [WATCHER]: 0 file(s) created or restored, 6 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.776Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.776Z - [REQUEST]: packages/base/dist/esm/index.d.ts,packages/base/dist/esm/index.js.map,packages/base/dist/esm/components/loading/index.js.map,packages/base/dist/esm/components/loading/index.js,packages/base/dist/esm/components/loading/index.d.ts,packages/base/dist/esm/index.js
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.776Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.777Z - Time taken for 'hash changed files from watcher' 0.3837912082672119ms
+Time for 'nx/core/project-json:createNodes' 0.940500020980835
+Time for 'nx/core/package-json:createNodes' 2.6655001640319824
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 5.509999990463257
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.791Z - Time taken for 'build-project-configs' 11.005125045776367ms
+Time for 'build typescript dependencies' 0.01087498664855957
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.817Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.817Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.817Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.817Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:37.818Z - Time taken for 'total execution time for createProjectGraph()' 22.157000064849854ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.129Z - [WATCHER]: 0 file(s) created or restored, 6 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.129Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.330Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.330Z - [REQUEST]: packages/base/dist/cjs/index.js,packages/base/dist/cjs/components/loading/index.js.map,packages/base/dist/cjs/index.d.ts,packages/base/dist/cjs/index.js.map,packages/base/dist/cjs/components/loading/index.js,packages/base/dist/cjs/components/loading/index.d.ts
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.330Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.331Z - Time taken for 'hash changed files from watcher' 0.2400829792022705ms
+Time for 'nx/core/project-json:createNodes' 0.18104219436645508
+Time for 'nx/core/package-json:createNodes' 1.3544590473175049
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.97124981880188
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.342Z - Time taken for 'build-project-configs' 8.967666864395142ms
+Time for 'build typescript dependencies' 0.010165929794311523
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.359Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.359Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.360Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.360Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:20:38.360Z - Time taken for 'total execution time for createProjectGraph()' 14.303208112716675ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:08.810Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:08.810Z - Done responding to the client recordOutputsHash
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:08.810Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:08.812Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:08.812Z - Done responding to the client handleRecordTaskRuns
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:08.812Z - Handled RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:08.813Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:08.813Z - Done responding to the client handleGetFlakyTasks
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:08.813Z - Handled GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:23:12.028Z - Closed a connection. Number of open connections: 1
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.226Z - [WATCHER]: apps/docs/sidebars.js was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.227Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.626Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.626Z - [REQUEST]: apps/docs/sidebars.js
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.626Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.628Z - Time taken for 'hash changed files from watcher' 0.12387490272521973ms
+Time for 'nx/core/project-json:createNodes' 0.7445828914642334
+Time for 'nx/core/package-json:createNodes' 3.7303340435028076
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.222249984741211
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.647Z - Time taken for 'build-project-configs' 16.731833934783936ms
+Time for 'build typescript dependencies' 1.660249948501587
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.666Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.666Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.666Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.666Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:02.666Z - Time taken for 'total execution time for createProjectGraph()' 15.42491602897644ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:31.387Z - [WATCHER]: apps/docs/sidebars.js was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:31.388Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.188Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.188Z - [REQUEST]: apps/docs/sidebars.js
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.188Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.190Z - Time taken for 'hash changed files from watcher' 0.10074996948242188ms
+Time for 'nx/core/project-json:createNodes' 0.1287081241607666
+Time for 'nx/core/package-json:createNodes' 2.6199159622192383
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.580000162124634
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.202Z - Time taken for 'build-project-configs' 9.661834001541138ms
+Time for 'build typescript dependencies' 1.7945828437805176
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.224Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.224Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.224Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.224Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:32.224Z - Time taken for 'total execution time for createProjectGraph()' 19.72337508201599ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:51.924Z - [WATCHER]: 0 file(s) created or restored, 8 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:51.924Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.525Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.525Z - [REQUEST]: apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/version-current-metadata-prop-751.json,apps/docs/.docusaurus/docusaurus-plugin-debug/default/docusaurus-debug-all-content-673.json,apps/docs/.docusaurus/docusaurus.config.mjs,apps/docs/.docusaurus/registry.js,apps/docs/.docusaurus/routes.js,apps/docs/.docusaurus/globalData.json,apps/docs/.docusaurus/docusaurus-plugin-content-docs/default/site-docs-components-loading-index-mdx-0a0.json,apps/docs/.docusaurus/routesChunkNames.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.525Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.527Z - Time taken for 'hash changed files from watcher' 0.37674999237060547ms
+Time for 'nx/core/project-json:createNodes' 0.2761249542236328
+Time for 'nx/core/package-json:createNodes' 2.8962090015411377
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 5.186167001724243
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.541Z - Time taken for 'build-project-configs' 10.904250144958496ms
+Time for 'build typescript dependencies' 1.3751249313354492
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.562Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.562Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.562Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.562Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:24:53.562Z - Time taken for 'total execution time for createProjectGraph()' 19.028249979019165ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:28.833Z - [WATCHER]: packages/base/src/components/loading/docs/api.md was created or restored
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:28.842Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:28.943Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:28.943Z - [REQUEST]: packages/base/src/components/loading/docs/api.md
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:28.943Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:28.945Z - Time taken for 'hash changed files from watcher' 0.12370800971984863ms
+Time for 'nx/core/project-json:createNodes' 1.127457857131958
+Time for 'nx/core/package-json:createNodes' 5.905667066574097
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 9.475915908813477
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:28.972Z - Time taken for 'build-project-configs' 23.4927499294281ms
+Time for 'build typescript dependencies' 2.206166982650757
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:29.001Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:29.001Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:29.001Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:29.001Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:29.001Z - Time taken for 'total execution time for createProjectGraph()' 25.18329095840454ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.129Z - [WATCHER]: packages/base/src/components/loading/docs/api.md was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.129Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.329Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.329Z - [REQUEST]: packages/base/src/components/loading/docs/api.md
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.329Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.331Z - Time taken for 'hash changed files from watcher' 0.11024999618530273ms
+Time for 'nx/core/project-json:createNodes' 0.1345829963684082
+Time for 'nx/core/package-json:createNodes' 2.0426249504089355
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.8874170780181885
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.341Z - Time taken for 'build-project-configs' 8.933207988739014ms
+Time for 'build typescript dependencies' 2.580667018890381
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.363Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.363Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.363Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.363Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:30.363Z - Time taken for 'total execution time for createProjectGraph()' 17.935666799545288ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.568Z - [WATCHER]: packages/base/src/components/loading/demo/basic.tsx was created or restored
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.569Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.670Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.671Z - [REQUEST]: packages/base/src/components/loading/demo/basic.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.671Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.674Z - Time taken for 'hash changed files from watcher' 0.2965841293334961ms
+Time for 'nx/core/project-json:createNodes' 1.0267081260681152
+Time for 'nx/core/package-json:createNodes' 3.9939160346984863
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.450334072113037
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.702Z - Time taken for 'build-project-configs' 25.861374855041504ms
+Time for 'build typescript dependencies' 2.524040937423706
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.723Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.723Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.723Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.723Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:26:53.723Z - Time taken for 'total execution time for createProjectGraph()' 18.88983392715454ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.225Z - [WATCHER]: packages/base/src/components/loading/demo/basic.tsx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.225Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.427Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.427Z - [REQUEST]: packages/base/src/components/loading/demo/basic.tsx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.427Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.428Z - Time taken for 'hash changed files from watcher' 0.11929202079772949ms
+Time for 'nx/core/project-json:createNodes' 1.0475001335144043
+Time for 'nx/core/package-json:createNodes' 4.3837080001831055
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.939291954040527
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.443Z - Time taken for 'build-project-configs' 12.794542074203491ms
+Time for 'build typescript dependencies' 1.4076669216156006
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.462Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.462Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.462Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.462Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:28:40.462Z - Time taken for 'total execution time for createProjectGraph()' 15.22587513923645ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:13.804Z - [WATCHER]: apps/docs/docs/components/loading/index.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:13.804Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.204Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.204Z - [REQUEST]: apps/docs/docs/components/loading/index.mdx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.204Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.206Z - Time taken for 'hash changed files from watcher' 0.1154170036315918ms
+Time for 'nx/core/project-json:createNodes' 0.2547919750213623
+Time for 'nx/core/package-json:createNodes' 2.067500114440918
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 5.511041879653931
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.218Z - Time taken for 'build-project-configs' 10.457375049591064ms
+Time for 'build typescript dependencies' 1.638334035873413
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.241Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.241Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.241Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.241Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.241Z - Time taken for 'total execution time for createProjectGraph()' 20.01099991798401ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.875Z - [WATCHER]: apps/docs/docs/components/loading/index.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:14.876Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.676Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.676Z - [REQUEST]: apps/docs/docs/components/loading/index.mdx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.676Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.677Z - Time taken for 'hash changed files from watcher' 0.12270808219909668ms
+Time for 'nx/core/project-json:createNodes' 0.24595904350280762
+Time for 'nx/core/package-json:createNodes' 1.54783296585083
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.9201250076293945
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.689Z - Time taken for 'build-project-configs' 9.317209005355835ms
+Time for 'build typescript dependencies' 0.009250164031982422
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.707Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.707Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.708Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.708Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:15.708Z - Time taken for 'total execution time for createProjectGraph()' 14.090083122253418ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:23.758Z - [WATCHER]: apps/docs/docs/components/loading/index.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:23.759Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.359Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.359Z - [REQUEST]: apps/docs/docs/components/loading/index.mdx
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.359Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.361Z - Time taken for 'hash changed files from watcher' 0.10495901107788086ms
+Time for 'nx/core/project-json:createNodes' 0.10750007629394531
+Time for 'nx/core/package-json:createNodes' 1.750042200088501
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 3.5144999027252197
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.371Z - Time taken for 'build-project-configs' 8.711750030517578ms
+Time for 'build typescript dependencies' 0.007999897003173828
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.391Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.391Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.391Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.391Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-26T11:30:25.391Z - Time taken for 'total execution time for createProjectGraph()' 16.195040941238403ms
+[NX v21.4.1 Daemon Server] - 2025-08-26T14:37:45.989Z - Closed a connection. Number of open connections: 0
+[NX v21.4.1 Daemon Server] - 2025-08-26T14:37:46.063Z - [WATCHER]: Stopping the watcher for /Users/jichangchun/code/personal/light (sources)
+[NX v21.4.1 Daemon Server] - 2025-08-26T14:37:46.063Z - [WATCHER]: Stopping the watcher for /Users/jichangchun/code/personal/light (outputs)
+[NX v21.4.1 Daemon Server] - 2025-08-26T14:37:46.063Z - Server stopped because: "10800000ms of inactivity"
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.802Z - Started listening on: /private/var/folders/3w/brf70s7s2719w968hkmwdkrc0000gn/T/9238644c6453b94e1193/d.sock
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.808Z - [WATCHER]: Subscribed to changes within: /Users/jichangchun/code/personal/light (native)
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.810Z - Established a connection. Number of open connections: 1
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.811Z - Established a connection. Number of open connections: 2
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.812Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.820Z - Time taken for 'loadSpecifiedNxPlugins' 0.9076249599456787ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.820Z - Closed a connection. Number of open connections: 1
+Time for 'plugin worker 97982 code loading' 1.5626251697540283
+Time for 'plugin worker 97983 code loading' 0.9698750972747803
+Time for 'plugin worker 97984 code loading' 0.9348340034484863
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.937Z - Time taken for 'Load Nx Plugin: /Users/jichangchun/code/personal/light/node_modules/.pnpm/nx@21.4.1/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 123.82654213905334ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.944Z - Time taken for 'Load Nx Plugin: /Users/jichangchun/code/personal/light/node_modules/.pnpm/nx@21.4.1/node_modules/nx/src/plugins/package-json' 131.11433291435242ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.955Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.955Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.955Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.956Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:48.959Z - Time taken for 'loadDefaultNxPlugins' 141.8154170513153ms
+Time for 'nx/core/project-json:createNodes' 0.5467500686645508
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.688667058944702
+Time for 'nx/core/package-json:createNodes' 210.43970799446106
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.184Z - Time taken for 'build-project-configs' 216.28312492370605ms
+Time for 'build typescript dependencies' 0.05945897102355957
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.203Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.204Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.204Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.204Z - Time taken for 'total for creating and serializing project graph' 392.032958984375ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.207Z - Done responding to the client project-graph
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.207Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 392. Response time: 3.
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.211Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.211Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.211Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.211Z - Time taken for 'preTasksExecution' 0.2741670608520508ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.276Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 2
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14517544675230001010" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "1925648334264695354"
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.290Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.290Z - Done responding to the client handleHashTasks
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.290Z - Handled HASH_TASKS. Handling time: 14. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.341Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.341Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:49.341Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 14. Response time: 0.
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.240Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.241Z - [WATCHER]: 0 file(s) created or restored, 6 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.341Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.341Z - [REQUEST]: packages/base/dist/esm/components/loading/index.js,packages/base/dist/esm/components/loading/index.js.map,packages/base/dist/esm/index.js,packages/base/dist/esm/index.d.ts,packages/base/dist/esm/index.js.map,packages/base/dist/esm/components/loading/index.d.ts
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.341Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.345Z - Time taken for 'hash changed files from watcher' 0.36795783042907715ms
+Time for 'nx/core/project-json:createNodes' 1.4290831089019775
+Time for 'nx/core/package-json:createNodes' 14.810209035873413
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 17.91479206085205
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.372Z - Time taken for 'build-project-configs' 26.96258282661438ms
+Time for 'build typescript dependencies' 0.01920795440673828
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.394Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.394Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.395Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.395Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.395Z - Time taken for 'total execution time for createProjectGraph()' 19.37095808982849ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.725Z - [WATCHER]: 0 file(s) created or restored, 6 file(s) modified, 0 file(s) deleted
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.726Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.928Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.929Z - [REQUEST]: packages/base/dist/cjs/index.js,packages/base/dist/cjs/index.d.ts,packages/base/dist/cjs/components/loading/index.js,packages/base/dist/cjs/components/loading/index.js.map,packages/base/dist/cjs/index.js.map,packages/base/dist/cjs/components/loading/index.d.ts
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.929Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.932Z - Time taken for 'hash changed files from watcher' 0.3885831832885742ms
+Time for 'nx/core/project-json:createNodes' 0.4695000648498535
+Time for 'nx/core/package-json:createNodes' 7.538750171661377
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 12.149374961853027
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:51.984Z - Time taken for 'build-project-configs' 41.0242919921875ms
+Time for 'build typescript dependencies' 0.022875070571899414
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:52.052Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:52.052Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:52.053Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:52.053Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:42:52.053Z - Time taken for 'total execution time for createProjectGraph()' 71.10524988174438ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:18.557Z - [WATCHER]: apps/docs/docs/components/loading/index.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:18.557Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:18.958Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:18.958Z - [REQUEST]: apps/docs/docs/components/loading/index.mdx
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:18.958Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:18.960Z - Time taken for 'hash changed files from watcher' 0.15537476539611816ms
+Time for 'nx/core/project-json:createNodes' 1.0975420475006104
+Time for 'nx/core/package-json:createNodes' 4.984791994094849
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 7.441375017166138
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:18.978Z - Time taken for 'build-project-configs' 14.857416868209839ms
+Time for 'build typescript dependencies' 1.9805829524993896
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:19.002Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:19.002Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:19.003Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:19.003Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:46:19.003Z - Time taken for 'total execution time for createProjectGraph()' 20.8735830783844ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.060Z - [WATCHER]: apps/docs/docs/intro/changelog.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.061Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.863Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.863Z - [REQUEST]: apps/docs/docs/intro/changelog.mdx
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.863Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.864Z - Time taken for 'hash changed files from watcher' 0.13933300971984863ms
+Time for 'nx/core/project-json:createNodes' 0.4596669673919678
+Time for 'nx/core/package-json:createNodes' 3.1064162254333496
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.4151670932769775
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.884Z - Time taken for 'build-project-configs' 17.570374965667725ms
+Time for 'build typescript dependencies' 1.622709035873413
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.904Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.904Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.905Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.905Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:11.905Z - Time taken for 'total execution time for createProjectGraph()' 16.90974998474121ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:15.906Z - [WATCHER]: apps/docs/plugins/custom-paths-config/index.js was modified
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:15.906Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.506Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.507Z - [REQUEST]: apps/docs/plugins/custom-paths-config/index.js
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.507Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.508Z - Time taken for 'hash changed files from watcher' 0.1315000057220459ms
+Time for 'nx/core/project-json:createNodes' 0.24879193305969238
+Time for 'nx/core/package-json:createNodes' 3.0281670093536377
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 5.007167100906372
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.519Z - Time taken for 'build-project-configs' 9.220208168029785ms
+Time for 'build typescript dependencies' 0.01679205894470215
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.540Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.540Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.540Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.541Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:47:17.541Z - Time taken for 'total execution time for createProjectGraph()' 17.666040897369385ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:45.448Z - [WATCHER]: apps/docs/docs/components/loading/index.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:45.449Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.650Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.650Z - [REQUEST]: apps/docs/docs/components/loading/index.mdx
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.650Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.652Z - Time taken for 'hash changed files from watcher' 0.23612499237060547ms
+Time for 'nx/core/project-json:createNodes' 0.7791249752044678
+Time for 'nx/core/package-json:createNodes' 4.070334196090698
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 5.76716685295105
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.667Z - Time taken for 'build-project-configs' 12.481916904449463ms
+Time for 'build typescript dependencies' 2.4689579010009766
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.693Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.694Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.694Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.694Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:48.694Z - Time taken for 'total execution time for createProjectGraph()' 22.44962501525879ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:58.468Z - [WATCHER]: apps/docs/docs/components/loading/index.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:58.468Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:59.929Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:49:59.929Z - [WATCHER]: apps/docs/docs/components/loading/index.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.869Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.869Z - [REQUEST]: apps/docs/docs/components/loading/index.mdx
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.869Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.870Z - Time taken for 'hash changed files from watcher' 0.10774993896484375ms
+Time for 'nx/core/project-json:createNodes' 0.5433750152587891
+Time for 'nx/core/package-json:createNodes' 2.332792043685913
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 4.726917028427124
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.881Z - Time taken for 'build-project-configs' 9.021541833877563ms
+Time for 'build typescript dependencies' 0.012624979019165039
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.902Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.902Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.902Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.902Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:04.902Z - Time taken for 'total execution time for createProjectGraph()' 16.850541830062866ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:24.820Z - [WATCHER]: apps/docs/docs/components/loading/index.mdx was modified
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:24.820Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.221Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.221Z - [REQUEST]: apps/docs/docs/components/loading/index.mdx
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.221Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.223Z - Time taken for 'hash changed files from watcher' 0.10708284378051758ms
+Time for 'nx/core/project-json:createNodes' 0.47037506103515625
+Time for 'nx/core/package-json:createNodes' 3.5673329830169678
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 5.346624851226807
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.236Z - Time taken for 'build-project-configs' 9.858500003814697ms
+Time for 'build typescript dependencies' 2.0149171352386475
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.256Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.256Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.256Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.256Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:50:31.256Z - Time taken for 'total execution time for createProjectGraph()' 17.828749895095825ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.409Z - [WATCHER]: packages/base/CHANGELOG.md was created or restored
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.409Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.511Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.511Z - [REQUEST]: packages/base/CHANGELOG.md
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.511Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.513Z - Time taken for 'hash changed files from watcher' 0.13083314895629883ms
+Time for 'nx/core/project-json:createNodes' 1.138334035873413
+Time for 'nx/core/package-json:createNodes' 5.7090840339660645
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 8.3822500705719
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.537Z - Time taken for 'build-project-configs' 21.87295889854431ms
+Time for 'build typescript dependencies' 1.7516670227050781
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.567Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.567Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.567Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.567Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:34.567Z - Time taken for 'total execution time for createProjectGraph()' 23.266541957855225ms
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:47.773Z - [WATCHER]: packages/base/CHANGELOG.md was modified
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:47.773Z - [WATCHER]: Processing file changes in outputs
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:47.974Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:47.974Z - [REQUEST]: packages/base/CHANGELOG.md
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:47.974Z - [REQUEST]: 
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:47.975Z - Time taken for 'hash changed files from watcher' 0.11995911598205566ms
+Time for 'nx/core/project-json:createNodes' 0.34720897674560547
+Time for 'nx/core/package-json:createNodes' 2.6801669597625732
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 5.145457983016968
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:47.989Z - Time taken for 'build-project-configs' 9.807333946228027ms
+Time for 'build typescript dependencies' 1.4915838241577148
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:48.018Z - Wrote project graph cache to /Users/jichangchun/code/personal/light/.nx/workspace-data/project-graph.json
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:48.018Z - [SYNC]: collect registered sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:48.019Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:48.019Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.4.1 Daemon Server] - 2025-08-27T02:51:48.019Z - Time taken for 'total execution time for createProjectGraph()' 26.98720908164978ms

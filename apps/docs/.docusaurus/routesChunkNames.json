@@ -1,0 +1,87 @@
+{
+  "/light-platform/__docusaurus/debug-c16": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---light-platform-docusaurus-debug-24-f-9fb"
+    }
+  },
+  "/light-platform/__docusaurus/debug/config-4af": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---light-platform-docusaurus-debug-24-f-9fb"
+    }
+  },
+  "/light-platform/__docusaurus/debug/content-e01": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---light-platform-docusaurus-debug-24-f-9fb"
+    },
+    "allContent": "allContent---light-platform-docusaurus-debug-content-246-7c9"
+  },
+  "/light-platform/__docusaurus/debug/globalData-0f1": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---light-platform-docusaurus-debug-24-f-9fb"
+    }
+  },
+  "/light-platform/__docusaurus/debug/metadata-343": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---light-platform-docusaurus-debug-24-f-9fb"
+    }
+  },
+  "/light-platform/__docusaurus/debug/registry-e51": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---light-platform-docusaurus-debug-24-f-9fb"
+    }
+  },
+  "/light-platform/__docusaurus/debug/routes-246": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---light-platform-docusaurus-debug-24-f-9fb"
+    }
+  },
+  "/light-platform/docs-f53": {
+    "__comp": "__comp---theme-doc-page-1-be-9be",
+    "__context": {
+      "plugin": "plugin---light-platform-docs-73-c-b79"
+    },
+    "versionMetadata": "versionMetadata---light-platform-docs-935-300"
+  },
+  "/light-platform/docs/best-practices/independent-app/-759": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---light-platform-docs-best-practices-independent-app-2-a-8-73a"
+  },
+  "/light-platform/docs/components/loading/-fc6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---light-platform-docs-components-loading-0-a-0-45d"
+  },
+  "/light-platform/docs/guides/contributing-34f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---light-platform-docs-guides-contributingd-43-129"
+  },
+  "/light-platform/docs/guides/dangerously-api-key-098": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---light-platform-docs-guides-dangerously-api-key-0-a-7-11f"
+  },
+  "/light-platform/docs/intro/changelog-a3e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---light-platform-docs-intro-changelogfde-d9c"
+  },
+  "/light-platform/docs/intro/getting-started-3ce": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---light-platform-docs-intro-getting-started-791-9e7"
+  },
+  "/light-platform/docs/intro/installation-460": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---light-platform-docs-intro-installation-39-d-8f6"
+  },
+  "/light-platform/-aa6": {
+    "__comp": "__comp---site-src-pages-index-tsx-1-df-d3e",
+    "__context": {
+      "plugin": "plugin---light-platform-217-ce8"
+    },
+    "config": "config---light-platform-5-e-9-a6f"
+  }
+}

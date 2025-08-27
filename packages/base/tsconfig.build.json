@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "declaration": true,
+    "composite": false,
+    "emitDeclarationOnly": false,
+    "module": "ESNext",
+    "target": "ES2016"
+  },
+  "exclude": ["**/__tests__", "**/*.test.ts", "**/*.test.tsx", "node_modules", "dist"]
+}

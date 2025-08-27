@@ -1,0 +1,20 @@
+/* Custom styles for component demos */
+.component-demo {
+  /* border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  background-color: var(--ifm-background-color); */
+}
+
+.component-demo-controls {
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+
+/* Code block styles */
+.code-block {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}

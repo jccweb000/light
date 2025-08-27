@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/sender/index",
+  "id": "components/sender/index",
+  "title": "Sender 发送框",
+  "description": "Sender 组件用于输入和发送消息。",
+  "source": "@site/docs/components/sender/index.mdx",
+  "sourceDirName": "components/sender",
+  "slug": "/components/sender/",
+  "permalink": "/light-platform/docs/components/sender/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/sender/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8,
+    "title": "Sender 发送框"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "Prompts 提示集",
+    "permalink": "/light-platform/docs/components/prompts/"
+  },
+  "next": {
+    "title": "Suggestion 快捷指令",
+    "permalink": "/light-platform/docs/components/suggestion/"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "unversionedId": "components/conversations/index",
+  "id": "components/conversations/index",
+  "title": "Conversations 管理对话",
+  "description": "用于承载用户侧发送的历史对话列表。",
+  "source": "@site/docs/components/conversations/index.mdx",
+  "sourceDirName": "components/conversations",
+  "slug": "/components/conversations/",
+  "permalink": "/light-platform/docs/components/conversations/",
+  "draft": false,
+  "editUrl": "https://github.com/your-username/shuyun-ui-components/tree/main/apps/docs/docs/components/conversations/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "title": "Conversations 管理对话"
+  },
+  "sidebar": "componentsSidebar",
+  "previous": {
+    "title": "Bubble 对话气泡",
+    "permalink": "/light-platform/docs/components/bubble/"
+  },
+  "next": {
+    "title": "ThoughtChain 思维链",
+    "permalink": "/light-platform/docs/components/thought-chain/"
+  }
+}
